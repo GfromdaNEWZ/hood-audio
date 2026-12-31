@@ -2,13 +2,14 @@
 // Globe: a stage name, a country, and a city and state, all sent by choice, kept only while that person is connected.
 // The city comes from Cloudflare's own guess for the connection, or from what the person typed. Its position is rounded to about 10 km, so it never marks a home.
 // Inbox: the words someone chose to send, the app version and the kind of computer. No names, accounts or IP addresses are stored.
-import { DurableObject } from 'cloudflare:workers';
+import { DurableObject } from 'cloudflare:workers'; import { Fans, isFan, fans, fanAdmin } from './fans.js'; export { Fans };
 const OPEN = { 'access-control-allow-origin': '*', 'access-control-allow-methods': 'POST', 'access-control-allow-headers': 'content-type' };
 const json = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { 'content-type': 'application/json', 'cache-control': 'no-store', ...OPEN } });
 export default {
   async fetch(q, env) {
     const p = new URL(q.url).pathname, world = () => env.ROOM.get(env.ROOM.idFromName('world')), box = () => env.INBOX.get(env.INBOX.idFromName('inbox'));
     if (q.headers.get('Upgrade') === 'websocket') return world().fetch(q);
+    if (isFan(p)) return fans(env).fetch(q);
     if (p === '/suggest') return q.method === 'OPTIONS' ? new Response(null, { status: 204, headers: OPEN }) : q.method === 'POST' ? box().fetch(q) : json({ ok: false }, 405);
     if (p === '/inbox' || p.startsWith('/inbox/')) return box().fetch(q);
     return new Response(p === '/' ? 'Hood Audio is online.' : 'Not found', { status: p === '/' ? 200 : 404 });
@@ -51,9 +52,10 @@ export class Inbox extends DurableObject {
     if ((this.env.INBOX_PASSWORD || '').length < 10) return page('<h1>Suggestions</h1><p>The inbox needs a password of 10 or more characters. Set INBOX_PASSWORD in Cloudflare, under Settings, Variables and Secrets.</p>', 503);
     if (q.method === 'POST' && q.headers.get('origin') !== u.origin) return page('<p>Not allowed.</p>', 403);
     if (q.method === 'POST' && p === '/inbox') return this.enter(q); if (!(await this.inside(q))) return this.door();
+    if (p === '/inbox/fans') return fanAdmin(q, this.env, page);
     if (q.method === 'POST' && p === '/inbox/delete') { const id = +(await q.formData()).get('id'); if (Number.isInteger(id)) this.sql.exec('DELETE FROM s WHERE id = ?', id); return new Response(null, { status: 303, headers: { location: '/inbox' } }); }
     const l = [...this.sql.exec('SELECT * FROM s ORDER BY id DESC LIMIT 200')], n = this.sql.exec('SELECT COUNT(*) AS n FROM s').one().n;
-    return page(`<h1>Suggestions</h1><p>${n ? `${n} in your inbox${n > 200 ? ', newest 200 shown' : ''}.` : 'Nothing yet.'}</p>${l.map((r) => `<article><small>${esc(r.k)} · ${new Date(r.at).toLocaleString('en-US', { timeZone: 'America/New_York', dateStyle: 'medium', timeStyle: 'short' })} · ${esc(r.p)} ${esc(r.v)}</small><p>${esc(r.t)}</p><form method="post" action="/inbox/delete"><input type="hidden" name="id" value="${r.id}"><button class="q">Delete</button></form></article>`).join('')}`);
+    return page(`<h1>Suggestions</h1><p><a href="/inbox/fans" style="color:#39ff5a">Fan tests</a></p><p>${n ? `${n} in your inbox${n > 200 ? ', newest 200 shown' : ''}.` : 'Nothing yet.'}</p>${l.map((r) => `<article><small>${esc(r.k)} · ${new Date(r.at).toLocaleString('en-US', { timeZone: 'America/New_York', dateStyle: 'medium', timeStyle: 'short' })} · ${esc(r.p)} ${esc(r.v)}</small><p>${esc(r.t)}</p><form method="post" action="/inbox/delete"><input type="hidden" name="id" value="${r.id}"><button class="q">Delete</button></form></article>`).join('')}`);
   }
   door(say = '', status = 200) { return page(`<h1>Suggestions</h1><form class="in" method="post" action="/inbox"><label for="w">Password</label><input id="w" name="w" type="password" autocomplete="current-password" required><button>Open</button>${say ? `<p role="alert">${say}</p>` : ''}</form>`, status); }
   async enter(q) {
