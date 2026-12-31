@@ -1,0 +1,1742 @@
+WEBVTT
+
+00:08.687 --> 00:13.419
+Welcome to Hood Audio, the recording
+studio made by GfromdaNEWZ.
+
+00:14.055 --> 00:19.079
+In this video I am going to walk
+you through everything in the app,
+
+00:19.109 --> 00:25.340
+page by page: what it does, how it works,
+and how to use it. We will take our time.
+
+00:25.978 --> 00:30.965
+I am an AI voice, and everything
+you see here is the real app.
+
+00:30.995 --> 00:37.600
+The rapper on the demo song is an AI voice
+too, so do not judge the bars too hard.
+
+00:38.983 --> 00:44.619
+Each part has its own chapter, so you can
+jump to what you need and come back later.
+
+00:45.267 --> 00:49.595
+When Hood Audio opens, it asks one
+question. What are you making?
+
+00:50.231 --> 00:56.223
+Pick Vocal to record your voice. It turns
+your mic up, lets you hear yourself,
+
+00:56.253 --> 00:58.077
+and hides the drum pads.
+
+00:58.715 --> 01:03.457
+Pick Beat Maker for the drum grid
+and the sounds. Or pick Sampler,
+
+01:03.487 --> 01:05.916
+to chop records and songs on pads.
+
+01:06.562 --> 01:12.213
+A template only sets the app up for
+the job and keeps the menu short.
+
+01:12.243 --> 01:17.894
+Nothing is taken away. Everything
+else is one click away, under More.
+
+01:18.543 --> 01:23.955
+You can also create a template of your
+own. Choose which page it opens on,
+
+01:23.985 --> 01:27.705
+your tempo, your mic gain,
+and what the menu shows.
+
+01:28.454 --> 01:32.649
+I want to show you all of it, so
+I will press Show me everything.
+
+01:37.374 --> 01:44.046
+First, let us look around. This is the
+Studio page, with a song already open.
+
+01:44.682 --> 01:51.380
+Down the left side are the tabs. Each one
+is a page: Studio, Beats, Lyrics, Mixer,
+
+01:51.410 --> 01:55.072
+Auto Tune, and so on.
+We will visit them all.
+
+01:55.714 --> 01:59.759
+Hold a tab and drag it to put
+your tabs in any order you like.
+
+02:00.393 --> 02:06.235
+At the top is the song display. It
+shows the name of the song, the time,
+
+02:06.265 --> 02:09.743
+the bar you are on, the tempo, and the key.
+
+02:10.382 --> 02:14.923
+It is not just a screen. Click
+the name to rename the song.
+
+02:14.953 --> 02:20.347
+Drag the tempo up or down to change
+it, or click it and type a number.
+
+02:20.981 --> 02:26.244
+Next to it are back to start,
+play, and the red record button.
+
+02:26.274 --> 02:30.087
+The space bar plays and
+stops, and R records.
+
+02:30.722 --> 02:36.635
+Punch is for fixing one line without redoing
+the whole take. We will do that later.
+
+02:37.271 --> 02:42.642
+Then come loop, which repeats a
+section, the metronome, undo, and redo.
+
+02:42.672 --> 02:48.347
+Undo goes back up to one hundred and
+twenty steps, so you can try anything.
+
+02:48.983 --> 02:51.836
+Here you set the tempo and the count-in,
+
+02:51.866 --> 02:55.872
+which is how many bars you
+hear before recording starts.
+
+02:55.902 --> 03:01.278
+Below that are the key and the scale.
+Auto Tune uses these, so they matter.
+
+03:01.910 --> 03:07.029
+These two small buttons open the settings
+and turn the LED lights on and off.
+
+03:07.663 --> 03:14.054
+On the right are the big AI buttons, AI
+Session and AI Mix & Master, then Mix,
+
+03:14.084 --> 03:19.982
+Master, Stems, and Songs. Each of
+those gets its own part of this video.
+
+03:22.566 --> 03:27.491
+And if you ever forget what something
+does, just rest your mouse on it.
+
+03:27.521 --> 03:30.980
+Hood Audio tells you what
+it is and how to use it.
+
+03:32.323 --> 03:35.165
+Let us hear a little of the
+song we are working on.
+
+03:49.282 --> 03:52.413
+Before you record, let
+us get your mic set up.
+
+03:52.443 --> 03:56.536
+At the bottom of the Studio page
+is the on-screen interface.
+
+03:57.174 --> 04:03.661
+It works like a real two channel studio
+box, but you do not need to own one.
+
+04:03.691 --> 04:10.264
+A USB mic, a headset, or a laptop mic
+works too. If you do have an interface,
+
+04:10.294 --> 04:12.837
+plug it in and choose it here.
+
+04:13.480 --> 04:19.892
+This menu picks which input your mic
+is plugged into. Input one, input two,
+
+04:19.922 --> 04:22.297
+and so on, up to thirty two.
+
+04:22.932 --> 04:29.009
+Gain is how loud your mic is. Turn it
+until your loudest line reaches yellow,
+
+04:29.039 --> 04:30.119
+and never red.
+
+04:30.763 --> 04:36.535
+Tone adds warmth, with a choice of preamps:
+Clean, Tube, Solid state, and Iron.
+
+04:36.565 --> 04:41.603
+Low cut removes rumble and mic stand
+bumps. Leave that on for vocals.
+
+04:42.254 --> 04:48.429
+The big knob is how loud you hear
+everything. It never changes your recording.
+
+04:48.459 --> 04:52.884
+Next to it are speakers,
+headphones, dim, cut, and mono,
+
+04:52.914 --> 04:57.896
+which checks how your song sounds
+on one speaker, like a phone.
+
+04:58.542 --> 05:04.226
+Not sure how to hook up your mic? Open
+Interface settings, then press Set up my mic.
+
+05:04.875 --> 05:10.526
+Choose your mic from the list, and it
+tells you exactly how to plug it in,
+
+05:10.556 --> 05:12.522
+and if it needs 48V power.
+
+05:13.157 --> 05:16.578
+Studio condenser mics need that 48V power,
+
+05:16.608 --> 05:22.742
+and it has to come from your real
+interface or adapter. No app can send it.
+
+05:22.772 --> 05:25.700
+But Hood Audio can check it for you.
+
+05:26.340 --> 05:32.280
+Press 48V check, turn on the 48V
+button on your box, and talk.
+
+05:32.310 --> 05:35.940
+When the mic wakes up, it turns green.
+
+05:38.922 --> 05:44.575
+If more than one mic is connected, Hood
+Audio asks what you are recording with.
+
+05:44.605 --> 05:50.401
+You can also open that yourself from the
+settings, with Find my mic or interface.
+
+05:51.038 --> 05:56.467
+Every mic shows a moving bar. Talk,
+and see which one jumps. Pick it,
+
+05:56.497 --> 06:00.581
+choose where you want to
+listen, and press Use this.
+
+06:01.216 --> 06:07.143
+The settings panel also has an Audio
+Control page. Mic gain, output volume,
+
+06:07.173 --> 06:12.623
+and latency, which is the delay
+between singing and hearing yourself.
+
+06:12.653 --> 06:17.230
+Lower feels better. If you hear
+clicks, raise it a little.
+
+06:17.869 --> 06:20.831
+And if your vocals ever land a little late,
+
+06:20.861 --> 06:25.842
+go to Interface settings and run Line
+up my recordings. It plays clicks,
+
+06:25.872 --> 06:30.574
+listens with your mic, measures the
+delay, and fixes every new take.
+
+06:35.038 --> 06:38.714
+Now let us make a beat. Open the Beats page.
+
+06:39.633 --> 06:45.911
+The quickest way is this green button,
+Make me a beat. First choose a style.
+
+06:45.941 --> 06:52.052
+There are sixteen, from trap, drill
+and boom bap to R&B, Afrobeats, house,
+
+06:52.082 --> 06:53.546
+and Japanese jazz.
+
+06:54.179 --> 06:59.982
+Now press it. It writes drums, bass,
+chords, and a melody that fit together,
+
+07:00.012 --> 07:01.824
+in the key of your song.
+
+07:11.475 --> 07:18.273
+Do not like it? Press it again, and you
+get a new one. When you find one you like,
+
+07:18.303 --> 07:22.352
+everything is yours to
+change, and yours to sell.
+
+07:30.370 --> 07:37.303
+Below the button is the sound library. You
+can look by drums, melody, chords, bass,
+
+07:37.333 --> 07:42.672
+hits, or effects, or search for
+a word, like koto, dark, or sax.
+
+07:43.312 --> 07:47.540
+Press play on a sound to hear
+it along with your beat,
+
+07:47.570 --> 07:51.798
+already in your key and tempo.
+Press Add to put it in.
+
+07:51.828 --> 07:55.188
+If you already have that part, it swaps it.
+
+07:55.897 --> 08:02.045
+Real records has over one hundred loops
+from records made between nineteen oh one
+
+08:02.075 --> 08:07.841
+and nineteen twenty one, from the Library
+of Congress. They are free to use,
+
+08:07.871 --> 08:09.595
+even in songs you sell.
+
+08:10.232 --> 08:13.335
+My sounds is for your own
+samples. Add a folder,
+
+08:13.365 --> 08:16.534
+and your loops are matched
+to your tempo and key.
+
+08:16.564 --> 08:20.059
+And the heart on any sound
+saves it to your favorites.
+
+08:20.692 --> 08:27.477
+This is the drum grid. Each row is a sound,
+and each square is a moment in time.
+
+08:27.507 --> 08:29.862
+It reads from left to right.
+
+08:30.493 --> 08:34.765
+Click a square to add a hit.
+Click again to take it away.
+
+08:34.795 --> 08:37.632
+Or hold and drag to paint a whole row.
+
+08:38.267 --> 08:42.895
+Right-click a hit for more.
+You can make it loud or soft,
+
+08:42.925 --> 08:47.471
+or turn it into a roll of two,
+three, or four fast hits.
+
+08:47.501 --> 08:50.658
+That is how you get those trap hi-hats.
+
+08:51.297 --> 08:54.435
+Each row has its own volume, a mute button,
+
+08:54.465 --> 09:00.402
+and a menu where you can load your own
+sample, tune it, or pan it left and right.
+
+09:00.943 --> 09:05.618
+Up here you change the whole drum
+kit. There are eleven of them.
+
+09:05.648 --> 09:11.499
+Starter beats fills the grid with a
+ready-made groove, if you want a head start.
+
+09:12.134 --> 09:17.336
+Under the drums is the piano roll,
+for bass, chords and melodies.
+
+09:17.366 --> 09:23.695
+Click to add a note. Drag it to move it,
+drag its right edge to make it longer,
+
+09:23.725 --> 09:26.029
+and right-click to delete it.
+
+09:26.666 --> 09:32.367
+The lighter rows are the notes in your
+key, so it is hard to hit a wrong one.
+
+09:32.397 --> 09:38.545
+You can pick from twenty six instruments,
+like eight oh eight bass, electric piano,
+
+09:38.575 --> 09:40.257
+strings, sax, and koto.
+
+09:40.894 --> 09:45.890
+You can also play it live. Keys A
+to K on your keyboard play notes,
+
+09:45.920 --> 09:52.042
+and a MIDI keyboard works too. Turn on Rec
+notes and it writes down what you play.
+
+09:52.676 --> 09:56.640
+Patterns are the letters up
+here. Each one is its own loop,
+
+09:56.670 --> 10:00.363
+so you can make one for the
+verse and one for the hook.
+
+10:00.393 --> 10:03.613
+Swing makes the beat feel
+looser and more human.
+
+10:04.247 --> 10:11.156
+When the loop feels right, press Build
+the song. Hood Audio lays it out for you,
+
+10:11.186 --> 10:14.886
+with an intro, verses, hooks, and an outro.
+
+10:16.520 --> 10:23.054
+Or use Put in song, to place one pattern
+at a time, exactly where you want it.
+
+10:23.693 --> 10:27.159
+And if you want a clean
+slate, press Start over.
+
+10:27.189 --> 10:32.329
+You can clear one pattern or the whole
+beat, and your vocals stay safe.
+
+10:36.977 --> 10:40.953
+If you would rather tap your
+beats out, press Pad machine.
+
+10:41.588 --> 10:46.271
+Here are sixteen pads, like a
+classic beat machine. Click them,
+
+10:46.301 --> 10:51.732
+tap them with the keys on your keyboard,
+or plug in a USB pad controller.
+
+10:52.370 --> 10:56.958
+There are four banks, A to D, so
+you have sixty four sounds at once.
+
+10:57.591 --> 11:03.570
+The screen shows the pad you hit last.
+These knobs shape it: volume, pitch, pan,
+
+11:03.600 --> 11:07.627
+where it starts, where it
+ends, and how long it rings.
+
+11:08.262 --> 11:10.294
+Reverse plays it backwards.
+
+11:10.324 --> 11:16.557
+Cut others stops the last sound when you
+hit the next one, so chops never pile up.
+
+11:17.190 --> 11:23.009
+Now the fun part, chopping a sample.
+Open Real records in the sound library,
+
+11:23.039 --> 11:25.626
+find one you like, and press Chop.
+
+11:26.560 --> 11:32.140
+It cuts the record into pieces. Eight,
+sixteen, or right where the hits are.
+
+11:32.170 --> 11:35.978
+Press Put on pads, and every
+piece gets its own pad.
+
+11:36.613 --> 11:42.005
+Now play the pieces in a new order, and
+an old record turns into your own beat.
+
+11:49.145 --> 11:54.998
+Press Rec and play along, and your hits
+are written into the pattern, on the beat.
+
+11:55.028 --> 11:58.873
+Repeat gives you fast rolls
+while you hold a pad down.
+
+11:59.514 --> 12:04.824
+Sixteen pitches spreads one sound
+across all the pads, from low to high,
+
+12:04.854 --> 12:10.164
+so you can play a melody with it.
+Sixteen levels goes from soft to loud.
+
+12:10.799 --> 12:15.095
+Press How to use it any time
+for a map of the whole machine.
+
+12:15.125 --> 12:20.143
+And Customize changes its color, its
+lights, and even the photo on it.
+
+12:26.164 --> 12:30.245
+Say you have a finished song,
+and you only want the beat.
+
+12:30.275 --> 12:35.078
+That is what Rip a beat is for. You
+will find it on the Beats page.
+
+12:35.739 --> 12:41.542
+Choose a song, and the AI takes the
+voice out. It runs on your own computer,
+
+12:41.572 --> 12:44.458
+so your song never gets sent anywhere.
+
+12:47.010 --> 12:50.914
+A normal song takes a few
+minutes. I will skip ahead.
+
+12:52.101 --> 12:55.738
+And there it is. The
+green on top is the beat.
+
+12:55.768 --> 12:59.326
+The grey underneath is
+the voice it took out.
+
+12:59.973 --> 13:03.432
+Listen to the song first, the way it was.
+
+13:10.069 --> 13:11.667
+And now, only the beat.
+
+13:19.262 --> 13:24.252
+It also finds the tempo, the
+key, and the cleanest loop.
+
+13:24.282 --> 13:31.514
+You can chop that loop onto the pads, put
+it in your song, or use the whole beat.
+
+13:31.544 --> 13:34.024
+You can keep the voice, too.
+
+13:34.663 --> 13:40.670
+One honest word here. If you did not make
+the song, it still belongs to someone.
+
+13:40.700 --> 13:42.934
+Practice with it all you want,
+
+13:42.964 --> 13:47.009
+but clear the sample before
+you release or sell yours.
+
+13:51.376 --> 13:55.121
+Got a beat? Time to write. Open Lyrics.
+
+13:55.754 --> 14:01.582
+This is a notepad that saves with
+your song. These buttons add a label,
+
+14:01.612 --> 14:05.295
+for the intro, verse,
+hook, bridge, or outro.
+
+14:05.928 --> 14:07.173
+Just start typing.
+
+14:11.594 --> 14:14.211
+On the right is a rhyming dictionary.
+
+14:14.241 --> 14:19.793
+It follows your cursor and shows words
+that rhyme with the one you just wrote.
+
+14:19.823 --> 14:22.369
+Exact rhymes first, then close ones.
+
+14:23.013 --> 14:25.590
+Press a word to drop it into your line.
+
+14:25.620 --> 14:29.000
+You can also type any word
+at the top to look it up.
+
+14:29.000 --> 14:33.789
+The small number beside each
+line counts the syllables,
+
+14:33.819 --> 14:37.747
+so you can keep your flow even
+from one line to the next.
+
+14:38.382 --> 14:41.756
+And your lyrics show up in
+the Studio while you record,
+
+14:41.786 --> 14:44.232
+so you never have to look at your phone.
+
+14:48.883 --> 14:54.014
+This is the big one. Let us
+record a vocal. Here is our beat,
+
+14:54.044 --> 14:55.960
+laid out in the Studio.
+
+14:56.596 --> 15:02.752
+Each row is a track. The red R means this
+is the track your voice will land on.
+
+15:02.782 --> 15:06.745
+M mutes a track, and S lets
+you hear only that one.
+
+15:07.380 --> 15:12.822
+Press Hear if you want to hear yourself,
+with all your effects, while you perform.
+
+15:12.852 --> 15:17.761
+Put your headphones on first, or the
+speakers will feed back into the mic.
+
+15:18.400 --> 15:22.618
+Click the ruler to choose where
+to start. Then press Record.
+
+15:23.255 --> 15:28.051
+The first time, you get a level
+test. Stay quiet for a second,
+
+15:28.081 --> 15:31.555
+then perform as loud as
+you will on the song.
+
+15:46.314 --> 15:49.357
+It checked the mic, the room, and the level,
+
+15:49.387 --> 15:52.221
+then counted me in and started by itself.
+
+15:57.149 --> 16:03.669
+Press Record again to stop. That is
+it. Your take is saved, automatically.
+
+16:04.407 --> 16:07.944
+While you were rapping, the
+Live AI mix was working.
+
+16:07.974 --> 16:10.757
+It listens to your voice and sets the EQ,
+
+16:10.787 --> 16:16.040
+the de-esser and the compressors to fit
+you, and sits you on top of the beat.
+
+16:17.727 --> 16:22.000
+Below it is every plugin your voice is
+going through. Click a name to open it,
+
+16:22.000 --> 16:25.471
+or click the circle to switch it off.
+
+16:26.110 --> 16:30.687
+And here is something important.
+What gets saved is your clean voice.
+
+16:30.717 --> 16:34.425
+The effects stay separate, so
+you can change them later.
+
+16:34.455 --> 16:39.833
+If you do want the effects baked in, press
+Record with effects before you record.
+
+16:40.467 --> 16:46.052
+Want another try? Go back and record
+over the same spot. Nothing gets erased.
+
+16:46.082 --> 16:47.437
+Every take is kept.
+
+16:57.250 --> 17:01.923
+Now click the clip, and a take
+menu shows up above the timeline.
+
+17:01.953 --> 17:06.112
+Pick the take you like best.
+You can even split the clip,
+
+17:06.142 --> 17:09.052
+and use a different take for each piece.
+
+17:09.688 --> 17:14.241
+What if only one line is wrong?
+That is what Punch is for.
+
+17:14.271 --> 17:18.983
+Drag across the bar numbers,
+over the part you want to redo.
+
+17:19.619 --> 17:24.685
+Then press Punch. It starts one
+bar early, records only that part,
+
+17:24.715 --> 17:26.229
+and stops by itself.
+
+17:27.779 --> 17:32.343
+Not better? The old version is
+still there, in the take menu.
+
+17:32.373 --> 17:38.142
+You can also press Punch while the song
+is playing, to jump in at any moment.
+
+17:42.461 --> 17:48.726
+Once you have some takes, you can arrange
+them. The colored blocks are called clips.
+
+17:49.363 --> 17:55.315
+Drag a clip to move it. It snaps to
+the beat, so it always lands in time.
+
+17:55.959 --> 18:01.629
+Grab the left or right edge to trim it.
+Drag a top corner to fade it in or out.
+
+18:02.262 --> 18:06.938
+Click a clip, put the white line where
+you want to cut, and press Split.
+
+18:06.968 --> 18:10.140
+Then you can move or delete
+each piece by itself.
+
+18:10.686 --> 18:16.908
+Copy repeats a clip right after itself. The
+bin deletes it. And undo brings it back.
+
+18:21.843 --> 18:25.718
+When a clip is selected,
+you can change its level,
+
+18:25.748 --> 18:30.950
+even out the volume with Normalize,
+play it in reverse, or mute it.
+
+18:31.586 --> 18:37.321
+Snap sets how tight the grid is. Hold
+Alt while you drag to ignore it.
+
+18:37.351 --> 18:44.156
+Zoom in and out here, or use control and
+the mouse wheel. Fit shows the whole song.
+
+18:44.793 --> 18:51.043
+Got a beat from somewhere else? Press Import,
+or drop files anywhere on the window.
+
+18:51.073 --> 18:56.037
+You can bring in several at once,
+and each one gets its own track.
+
+18:56.067 --> 18:59.593
+Hood Audio reads the tempo
+and the key for you.
+
+19:00.235 --> 19:06.684
+To add an empty track, press Track, and
+choose vocal, drums, or an instrument.
+
+19:07.255 --> 19:13.887
+This little menu tells the AI what each
+track is. Lead vocal, backing vocal, drums,
+
+19:13.917 --> 19:16.295
+bass, and so on. Set it right,
+
+19:16.325 --> 19:21.913
+because the automatic mix treats a
+vocal very differently from a bass.
+
+19:23.172 --> 19:28.245
+And the three dots on a track let you
+rename it, duplicate it, move it,
+
+19:28.275 --> 19:30.473
+change its color, or delete it.
+
+19:35.111 --> 19:39.063
+Now for everybody's favorite.
+Auto Tune has its own page.
+
+19:39.695 --> 19:43.782
+First pick the track you want
+to tune. Then turn it on.
+
+19:44.414 --> 19:49.378
+It measures the pitch of your voice
+almost two hundred times a second,
+
+19:49.408 --> 19:53.515
+finds the closest note in your
+key, and moves you onto it.
+
+19:54.157 --> 19:58.698
+So the key has to be right. If you
+do not know it, press Find key,
+
+19:58.728 --> 20:02.299
+and Hood Audio listens to
+the beat and works it out.
+
+20:04.154 --> 20:11.602
+Then pick a style. Hard tune is the robot
+sound. Melodic rap is fast but smoother.
+
+20:11.632 --> 20:17.985
+R&B smooth is natural. Barely there
+fixes you without anyone noticing.
+
+20:18.619 --> 20:21.515
+Listen to this vocal with no tuning first.
+
+20:29.666 --> 20:31.061
+And here is Hard tune.
+
+20:41.897 --> 20:47.285
+While it plays, you can see the note you
+sang, next to the note everyone hears.
+
+20:47.917 --> 20:52.737
+These knobs fine tune it. Speed
+is how fast it grabs the note.
+
+20:52.767 --> 20:57.509
+Amount is how far it pulls.
+Humanize lets long notes breathe.
+
+20:57.539 --> 21:01.186
+Throat makes the voice
+sound bigger or smaller.
+
+21:01.216 --> 21:04.080
+And Mix blends in your natural voice.
+
+21:04.717 --> 21:10.080
+Voice range matches it to your voice.
+High voices get the shortest delay.
+
+21:10.713 --> 21:16.454
+To record with it, press Hear yourself,
+put on headphones, and hit Record.
+
+21:16.484 --> 21:20.587
+You hear the tuned voice,
+but the clean one is saved.
+
+21:20.617 --> 21:23.550
+So you can change the tuning any time.
+
+21:27.877 --> 21:29.564
+Recording alone is hard,
+
+21:29.594 --> 21:33.928
+because you are the artist and
+the engineer at the same time.
+
+21:33.958 --> 21:37.505
+AI Session takes the engineer
+part off your hands.
+
+21:38.139 --> 21:44.415
+Press it, and tell it who is recording.
+That can be you, a friend at the same mic,
+
+21:44.445 --> 21:45.800
+or someone online.
+
+21:46.436 --> 21:51.609
+It already knows the parts of your
+song. Tick the ones you want to record.
+
+21:51.639 --> 21:53.719
+I will only do the first hook.
+
+21:54.355 --> 21:58.000
+Choose how many takes of each
+part, if you want adlibs after,
+
+21:59.030 --> 22:04.441
+and if it should mix the song at the
+end. Then press Start the session,
+
+22:04.471 --> 22:06.204
+and step up to the mic.
+
+22:12.353 --> 22:17.949
+It counts you in and records the part.
+The big words tell you what is happening,
+
+22:17.979 --> 22:23.364
+the green bar shows how far along you
+are, and your lyrics are on the screen.
+
+22:24.004 --> 22:29.312
+When the part is over, it stops by
+itself, and sets up the next take.
+
+22:29.342 --> 22:31.556
+You never touch the computer.
+
+22:32.195 --> 22:37.169
+If you mess up, press Do it
+again, or tap R. Space pauses,
+
+22:37.199 --> 22:39.671
+and N skips to the next part.
+
+22:40.312 --> 22:41.959
+I will skip ahead to the end.
+
+22:43.148 --> 22:49.009
+Session done. It recorded every take,
+kept the cleanest one, with fewer gaps,
+
+22:49.039 --> 22:55.283
+no distortion, and closer to the right
+notes. Then it mixed and mastered the song.
+
+22:55.918 --> 23:01.574
+It can not judge your style, only the
+facts. So the other takes are all saved,
+
+23:01.604 --> 23:04.490
+in case you like a different one better.
+
+23:17.445 --> 23:23.168
+You can also run Hood Audio with your voice.
+See the green dot at the bottom left?
+
+23:23.198 --> 23:25.974
+That means it is listening for commands.
+
+23:26.614 --> 23:32.651
+It listens on your own computer. Nothing
+you say is saved, or sent anywhere.
+
+23:33.286 --> 23:38.441
+Say AI and then what you want. Or
+say hey AI and then what you want.
+
+23:38.471 --> 23:42.025
+The short commands work
+without it. Watch this.
+
+23:42.055 --> 23:45.533
+I will use another voice
+to talk into the mic.
+
+23:46.711 --> 23:47.397
+(voice command) Record.
+
+24:01.353 --> 24:02.428
+(voice command) Stop recording.
+
+24:05.257 --> 24:08.938
+It stopped, and it cut those
+words off the end of the take,
+
+24:08.968 --> 24:11.203
+so you do not hear them in the song.
+
+24:14.761 --> 24:15.670
+(voice command) Play it back.
+
+24:25.593 --> 24:31.912
+You can say, do it again. You can say,
+mix and master. Or say AI engineering,
+
+24:31.942 --> 24:35.953
+and the AI Session you
+just saw starts by itself.
+
+24:38.335 --> 24:44.666
+For the full list, press Voice commands
+at the bottom. You can turn it off there,
+
+24:44.696 --> 24:45.096
+too.
+
+24:51.506 --> 24:58.195
+Now let us mix. The Mixer shows every
+track as a strip, standing side by side.
+
+24:58.829 --> 25:03.930
+The fader sets how loud the track is.
+The meters beside it show the level.
+
+25:04.563 --> 25:07.854
+Pan places a sound to the left or the right.
+
+25:07.884 --> 25:12.760
+Keep your lead vocal and bass in
+the center, and spread the rest.
+
+25:13.396 --> 25:18.400
+These two knobs send the track to
+a shared reverb and a shared echo.
+
+25:18.430 --> 25:22.620
+Around ten to twenty percent
+is a good start for a vocal.
+
+25:22.650 --> 25:28.543
+When everything shares one reverb, the
+song sounds like it was made in one room.
+
+25:29.189 --> 25:34.230
+Listen while I turn the reverb up
+on the vocal, and then back down.
+
+25:44.444 --> 25:49.480
+At the top of each strip are its plugins.
+The sound flows from top to bottom,
+
+25:49.510 --> 25:52.441
+and you can drag them
+into a different order.
+
+25:53.077 --> 25:55.498
+And on the far right is the Master.
+
+25:55.528 --> 25:58.000
+Everything ends there before
+it reaches your ears.
+
+26:03.342 --> 26:07.838
+Plugins change how a track sounds. Hood
+Audio comes with twenty two of them,
+
+26:07.868 --> 26:10.935
+all built in, and all
+explained on the Plugins page.
+
+26:11.569 --> 26:16.660
+They are sorted by what they do. I
+will tell you what each one is for.
+
+26:16.690 --> 26:21.561
+Do not worry about remembering it
+all. It is written on every card.
+
+26:22.197 --> 26:26.355
+First, pitch. Hood Tune is
+the Auto Tune you just heard.
+
+26:26.385 --> 26:30.917
+Shape Shift makes a voice deeper,
+higher, bigger, or smaller.
+
+26:31.553 --> 26:37.820
+Dynamics control loud and quiet. Doorman
+closes the mic when you are not talking,
+
+26:37.850 --> 26:42.640
+so nobody hears your fan. Ess
+Tamer calms down sharp S sounds.
+
+26:43.274 --> 26:48.507
+Then three compressors. Concrete FET
+is fast and punchy, great for rap.
+
+26:48.537 --> 26:52.212
+Velvet Opto is slow and
+smooth, great for singing.
+
+26:52.242 --> 26:55.918
+And Crew Glue makes a group
+of tracks move as one.
+
+26:56.551 --> 27:00.866
+EQ changes the tone. Crystal
+EQ is clean and exact,
+
+27:00.896 --> 27:06.828
+for cutting out what you do not like.
+Block Console has more attitude.
+
+27:06.858 --> 27:10.065
+Silk Passive adds soft bass and shine.
+
+27:10.699 --> 27:16.946
+Color adds character. Basement Pre is a warm
+mic preamp. Reel Heat sounds like tape.
+
+27:16.976 --> 27:23.223
+Skylight adds air on top. And Phone Booth
+makes you sound like you are on the phone.
+
+27:23.856 --> 27:28.640
+Space puts you in a room. Steel
+Plate is the classic vocal reverb.
+
+27:28.670 --> 27:32.286
+Room and Hall go from a
+small booth to a big hall.
+
+27:32.316 --> 27:36.807
+Echo Block is a tape echo that
+repeats in time with your song.
+
+27:37.443 --> 27:40.832
+Width makes things wide.
+Wide Chorus is dreamy.
+
+27:40.862 --> 27:46.215
+Stacker makes one voice sound like
+three. Wide Load opens up a whole beat,
+
+27:46.245 --> 27:48.761
+while the bass stays in the middle.
+
+27:49.395 --> 27:54.919
+And for mastering, Three Way controls
+lows, mids and highs separately.
+
+27:54.949 --> 27:59.362
+Ceiling makes the song loud,
+without letting it distort.
+
+27:59.995 --> 28:04.920
+Let us put one on. Click Phone
+Booth. You get a full description,
+
+28:04.950 --> 28:09.417
+and ready-made presets. Choose
+the track, and press Add it.
+
+28:17.359 --> 28:20.908
+Now I will take it off, and try Shape Shift.
+
+28:32.861 --> 28:36.202
+Back in the Studio, click
+any plugin to open it.
+
+28:36.232 --> 28:41.469
+Turn the knobs by dragging up and down.
+Double-click a knob to put it back.
+
+28:42.115 --> 28:47.406
+Every plugin has presets here, and the
+question mark tells you what it does,
+
+28:47.436 --> 28:48.456
+in plain words.
+
+28:49.090 --> 28:53.821
+You can also make your own. On the
+Plugins page, open Manage and add,
+
+28:53.851 --> 28:56.028
+then press Make your own plugin.
+
+28:56.661 --> 29:02.969
+Give it a name, stack the parts you want
+inside, and even put your own photo on it.
+
+29:02.999 --> 29:08.162
+Then your whole vocal chain is one
+click. You can save it as a file,
+
+29:08.192 --> 29:11.293
+and share it with other Hood Audio users.
+
+29:12.038 --> 29:15.828
+Hearts mark your favorites, and these
+switches hide the ones you never use.
+
+29:16.463 --> 29:20.820
+One thing to know. Plugins from
+other companies, like VSTs,
+
+29:20.850 --> 29:26.768
+do not load in Hood Audio yet. You use
+the ones built in, and the ones you make.
+
+29:31.105 --> 29:38.144
+Here is a song with nothing done to it yet.
+Just the beat, and raw vocals. Listen.
+
+29:48.591 --> 29:52.468
+Now press AI Mix & Master. One button.
+
+29:53.517 --> 29:58.526
+It listens to every track, one
+by one. It cleans up the vocal,
+
+29:58.556 --> 30:04.785
+makes room for it in the beat, sets the
+levels, pans things out, adds reverb,
+
+30:04.815 --> 30:07.385
+and then masters the whole song.
+
+30:08.179 --> 30:13.836
+Done. The song is now at the loudness
+that Spotify and Apple Music play at.
+
+30:13.866 --> 30:18.537
+Open What it did, and it shows
+you every single move, and why.
+
+30:19.187 --> 30:20.712
+Now the same part again.
+
+30:31.862 --> 30:35.015
+Do not love it? Undo puts everything back.
+
+30:35.045 --> 30:38.881
+And every knob it touched
+is still yours to change.
+
+30:39.522 --> 30:44.581
+You can also do the two steps
+separately. Mix has four styles.
+
+30:44.611 --> 30:51.476
+Balanced is even and clear. Up front puts
+the vocal loud and dry, for rap and drill.
+
+30:52.109 --> 30:59.384
+Warm and close is soft, for R&B. Spacious
+has long reverbs and echoes. Pick one,
+
+30:59.414 --> 31:00.937
+and press Mix it.
+
+31:01.573 --> 31:05.825
+Master has three loudness levels.
+Streaming keeps the punch.
+
+31:05.855 --> 31:10.891
+Loud competes with new releases. Very
+loud is for clubs and SoundCloud.
+
+31:11.527 --> 31:17.054
+Or choose a song you like, and it matches
+the tone and the loudness of that one.
+
+31:22.439 --> 31:28.876
+Ever hear a song and think, I want mine
+to sound like that? Open Copy a sound.
+
+31:29.568 --> 31:35.185
+Choose A finished song, and upload
+it. It is measured on your computer,
+
+31:35.215 --> 31:40.354
+and never sent anywhere. I will
+use a song I made for this video.
+
+31:41.002 --> 31:46.754
+It reads how loud it is, how bright,
+how wide, and how loud the vocal sits.
+
+31:46.784 --> 31:49.453
+Then press Copy its mix and master.
+
+31:51.184 --> 31:57.536
+Now you see your song before, your song
+now, and the reference, side by side.
+
+31:58.472 --> 32:04.476
+The other tab is A vocal. Upload a vocal
+you love, and it listens for auto tune,
+
+32:04.506 --> 32:07.871
+tone, compression,
+doubles, echo, and reverb.
+
+32:07.901 --> 32:13.227
+Then it builds that chain on your
+track, with the plugins you just saw.
+
+32:13.863 --> 32:18.893
+It gets close, not identical. It
+copies the treatment, not the person.
+
+32:18.923 --> 32:21.495
+Your voice still has to do the rest.
+
+32:25.827 --> 32:32.118
+Your song saves by itself while you
+work. You can see it here, under Songs.
+
+32:32.752 --> 32:38.294
+Click Songs to start a new one, rename
+this one, or open an older one.
+
+32:38.324 --> 32:43.071
+They are all on your own computer,
+in a folder you can open.
+
+32:43.717 --> 32:48.291
+When the song is finished,
+press Save as WAV or MP3.
+
+32:48.927 --> 32:53.639
+WAV, twenty four bit, is what
+you send to your distributor.
+
+32:53.669 --> 32:58.864
+MP3 is for sending to people. Tick
+what you want, and press Save.
+
+32:59.648 --> 33:04.170
+There it is. Press Open folder,
+and you can drag it anywhere.
+
+33:04.811 --> 33:09.692
+Stems saves every track as its
+own file, all the same length,
+
+33:09.722 --> 33:15.408
+so they line up in any other studio
+program. Send those to an engineer,
+
+33:15.438 --> 33:16.535
+or a producer.
+
+33:17.745 --> 33:21.133
+One file for each track,
+with your effects on it.
+
+33:25.477 --> 33:30.791
+Your friend is in another city? You
+can still make a song together.
+
+33:30.821 --> 33:32.227
+Open Live session.
+
+33:32.862 --> 33:38.418
+There are two kinds. A recording
+session records a guest into your song,
+
+33:38.448 --> 33:43.771
+at full quality. A beat session lets
+everybody work on the same beat,
+
+33:43.801 --> 33:45.090
+at the same time.
+
+33:45.726 --> 33:50.415
+I will start a recording session.
+The invite is copied for you,
+
+33:50.445 --> 33:53.037
+so just paste it in a text or a DM.
+
+33:53.669 --> 33:58.284
+Your friend opens Hood Audio,
+pastes it in, and presses Join.
+
+33:58.314 --> 34:04.225
+Then you see them asking to come in.
+Press Let in. Nobody gets in without you.
+
+34:04.756 --> 34:09.704
+This is what your guest sees. It
+checks their mic, sets their level,
+
+34:09.734 --> 34:14.389
+reminds them to wear headphones,
+and then they press I am ready.
+
+34:14.878 --> 34:19.123
+You can turn your cameras on,
+too. Everyone in the room can.
+
+34:19.153 --> 34:24.466
+The pictures go straight between your
+computers, and they are not recorded.
+
+34:25.398 --> 34:28.905
+Talk through your talk
+mic, or type in the chat.
+
+34:30.196 --> 34:34.653
+Now record them. Pick the
+track, and press Record guest.
+
+34:39.651 --> 34:44.190
+Your guest hears the song on
+their side and performs to it.
+
+34:44.220 --> 34:50.074
+Their take is recorded on their own
+computer, and sent over at full quality.
+
+34:50.104 --> 34:54.411
+So even if the call gets
+choppy, the recording does not.
+
+34:56.727 --> 35:00.939
+And there it is, on your
+timeline, with their name on it.
+
+35:00.969 --> 35:03.618
+You mix it just like your own voice.
+
+35:04.353 --> 35:10.026
+You can also let the AI run it. It
+counts your guest in, records each part,
+
+35:10.056 --> 35:15.044
+and keeps the best takes, just like
+the AI Session you saw before.
+
+35:18.472 --> 35:24.007
+Want to make a beat together instead?
+Switch to Beat session, and go to the beat.
+
+35:24.639 --> 35:31.129
+Now everything you both do shows up on
+both screens, right away. Watch the drums.
+
+35:31.159 --> 35:35.797
+I am not touching anything.
+That is my guest, adding hits.
+
+35:53.132 --> 35:59.189
+Your vocals stay on your computer. Only
+the beat is shared. When you are done,
+
+35:59.219 --> 36:02.310
+press Leave, and you both keep the song.
+
+36:06.639 --> 36:12.924
+If your people are on Discord, open the
+Discord page. It does three things.
+
+36:13.559 --> 36:17.323
+One. It can post an invite
+to your live session,
+
+36:17.353 --> 36:22.619
+right into a channel on your server.
+You make a webhook in Discord,
+
+36:22.649 --> 36:28.942
+which is just a private link, and paste
+it here once. The steps are on the page.
+
+36:29.575 --> 36:33.817
+Two. It shows you how to go live
+with your camera and your screen,
+
+36:33.847 --> 36:36.405
+so your whole server can watch you work.
+
+36:37.041 --> 36:42.054
+Three. Your friends can hear you with
+your effects on, Auto Tune and all,
+
+36:42.084 --> 36:46.821
+during a normal Discord call. For
+that you need a free virtual cable,
+
+36:46.851 --> 36:49.653
+and the Stream page takes you through it.
+
+36:50.294 --> 36:55.375
+So let us go there. Stream sends your mic,
+with plugins on it, to other programs.
+
+36:55.405 --> 36:57.395
+Press Send my mic to turn it on.
+
+36:58.028 --> 37:02.818
+These plugins are only for streaming.
+They never touch your song.
+
+37:02.848 --> 37:08.008
+Pick a ready-made sound, like Clean
+booth, Hard tune, or Stream voice.
+
+37:08.642 --> 37:13.427
+For OBS, add a Browser source,
+and paste this address.
+
+37:13.457 --> 37:19.223
+Your voice shows up right in the
+OBS mixer, with no cable needed.
+
+37:19.860 --> 37:24.556
+And if you want your viewers to hear
+the beat, turn on Send the song too.
+
+37:28.805 --> 37:32.436
+Your song is done. Now
+people need to hear it.
+
+37:32.466 --> 37:38.087
+Reels makes a vertical video for
+TikTok, Instagram, and YouTube Shorts.
+
+37:38.724 --> 37:43.706
+Press Find the best part, and it picks the
+strongest section of the song for you.
+
+37:44.396 --> 37:50.689
+Choose fifteen, thirty, or sixty
+seconds. Then choose a style. Skyline,
+
+37:50.719 --> 37:54.073
+a spinning record, a pulse, or a wave.
+
+37:54.707 --> 37:59.801
+Upload a photo for the background.
+Type your title and your name,
+
+37:59.831 --> 38:03.349
+and put your lyrics here,
+one line at a time.
+
+38:06.130 --> 38:08.161
+Press Preview to watch it with sound.
+
+38:17.805 --> 38:19.506
+Like it? Press Make the reel.
+
+38:21.408 --> 38:25.815
+It is saved as a normal
+video file, ready to post.
+
+38:30.251 --> 38:34.846
+This is your studio, so it
+should look like it. Open Look.
+
+38:35.811 --> 38:42.397
+There are six color themes. Red light,
+Ice, Gold, Violet, Bone, and the original,
+
+38:42.427 --> 38:43.295
+Hood black.
+
+38:44.297 --> 38:49.521
+Or pick your own colors for the buttons,
+the song display, and the background.
+
+38:50.160 --> 38:55.508
+You can put your own photo behind the
+whole app, the top bar, the mixer,
+
+38:55.538 --> 39:00.363
+the plugins, or the pad machine.
+Click one, and choose a picture.
+
+39:01.096 --> 39:05.937
+It can even take the color from your
+photo, and use it for the buttons.
+
+39:05.967 --> 39:09.985
+And these sliders set how dark
+and how blurry the photo is.
+
+39:10.618 --> 39:12.460
+Here is the Studio with it on.
+
+39:13.590 --> 39:18.836
+And then, the lights. This button
+turns on LED lights around the screen,
+
+39:18.866 --> 39:20.961
+and they move with your beat.
+
+39:27.598 --> 39:32.409
+In Settings, under Look, you choose
+the style. Flash with the beat,
+
+39:32.439 --> 39:38.116
+run around the edge, slow wave, color
+party, or a steady glow with no flashing.
+
+39:38.759 --> 39:44.476
+The other tabs in here let you change your
+template, put your tabs back in order,
+
+39:44.506 --> 39:47.315
+and choose how much the AI talks to you.
+
+39:53.750 --> 40:00.437
+There are a few extras that make it feel
+like home. In the bottom corner is a clock.
+
+40:00.467 --> 40:04.835
+Click it, type your city, and
+you get the weather, too.
+
+40:07.181 --> 40:12.913
+Scores follows live games while you work.
+Football, basketball, baseball, hockey,
+
+40:12.943 --> 40:16.753
+and soccer. These are made-up
+games, just to show you.
+
+40:17.385 --> 40:23.141
+If you have a parlay, add your picks,
+and it tracks the live numbers for you.
+
+40:23.171 --> 40:26.898
+It only follows the stats.
+It does not place bets,
+
+40:26.928 --> 40:29.753
+and it does not tell you what to pick.
+
+40:30.390 --> 40:37.374
+It can also run across the top on a scrolling
+screen, with your scores, the weather,
+
+40:37.404 --> 40:42.217
+or your own words. Turn that
+on in Settings, under Scores.
+
+40:43.150 --> 40:47.892
+Live globe shows who has Hood Audio
+open around the world, right now.
+
+40:47.922 --> 40:49.621
+These names are examples.
+
+40:50.256 --> 40:54.380
+You are not on it unless you
+choose to be. If you do,
+
+40:54.410 --> 41:00.257
+people see your stage name and your
+country. Never your city, your address,
+
+41:00.287 --> 41:01.276
+or your song.
+
+41:02.021 --> 41:07.259
+Suggest is how you talk to the person
+who makes this app. Got an idea,
+
+41:07.289 --> 41:13.128
+or found a problem? Write it, and press
+Send. It goes straight to GfromdaNEWZ.
+
+41:13.764 --> 41:18.961
+And if you are ever stuck, open Ask.
+Type a question in your own words.
+
+41:20.380 --> 41:25.135
+It gives you the steps, and
+takes you to the right page.
+
+41:25.165 --> 41:30.261
+There are more than forty topics,
+it works with no internet,
+
+41:30.291 --> 41:32.995
+and you can ask by talking, too.
+
+41:33.438 --> 41:39.185
+Last thing. When a new version is ready,
+Hood Audio tells you, and updates itself.
+
+41:39.215 --> 41:42.285
+Your songs and settings stay where they are.
+
+41:46.617 --> 41:51.197
+Before you go, let me be straight with you
+about what Hood Audio does not do yet.
+
+41:51.841 --> 41:55.632
+It does not load VST plugins
+from other companies.
+
+41:55.662 --> 42:00.294
+On Windows it uses the normal
+Windows sound system, not ASIO,
+
+42:00.324 --> 42:05.720
+so a very fast setup may feel a little
+tighter in a big studio program.
+
+42:06.366 --> 42:12.750
+It is for computers. There is no phone
+version. And there is a Mac version,
+
+42:12.780 --> 42:18.139
+but it has not been tried on a
+real Mac yet, so if you test it,
+
+42:18.169 --> 42:20.448
+please tell us how it goes.
+
+42:21.088 --> 42:27.189
+So where should you start? Make a
+beat, or import one. Record one hook.
+
+42:27.219 --> 42:32.111
+Press AI Mix & Master, and
+listen. You can do that today.
+
+42:33.348 --> 42:36.695
+Everything else will be
+there when you need it.
+
+42:36.725 --> 42:41.077
+And you can always come back to
+this video, or just open Ask.
+
+42:41.711 --> 42:46.480
+Hood Audio was created by
+GfromdaNEWZ. Thank you for watching.
+
+42:46.510 --> 42:48.183
+Now go make something.

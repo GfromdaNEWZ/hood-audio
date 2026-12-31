@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hood Audio: the full walkthrough</title><meta name="description" content="Everything in Hood Audio, page by page, in 43 minutes."><link rel="icon" href="logo.png">
+<style>
+@font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%}
+*{box-sizing:border-box}body{margin:0;background:#070807;color:#f4f1ea;font:16px/1.5 Archivo,system-ui,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:22px 16px 60px}
+header{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:16px}
+h1{font-size:clamp(22px,3.4vw,34px);font-weight:800;font-stretch:120%;line-height:1.1;margin:0}
+a.go{background:#3dff5c;color:#000;font-weight:700;padding:11px 18px;border-radius:8px;text-decoration:none}a.go:hover{background:#7dff91}
+video{width:100%;aspect-ratio:16/9;background:#000;border:1px solid #26302a;border-radius:10px;display:block}
+p{color:#b9bdb6;margin:14px 0 26px;max-width:70ch}h2{font-size:20px;margin:0 0 12px}
+ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}
+button{width:100%;display:flex;justify-content:space-between;gap:12px;text-align:left;font:inherit;color:inherit;background:#101310;border:1px solid #26302a;border-radius:8px;padding:11px 14px;cursor:pointer}
+button b{font-weight:600}button span{color:#3dff5c;font-variant-numeric:tabular-nums}button:hover,button.on{border-color:#3dff5c}
+:focus-visible{outline:2px solid #3dff5c;outline-offset:2px}
+</style></head><body><main>
+<header><h1>Hood Audio: the full walkthrough</h1><a class="go" href="https://github.com/GfromdaNEWZ/hood-audio#download">Download Hood Audio</a></header>
+<video id="v" controls playsinline preload="metadata" poster="poster.jpg"><source src="walkthrough.mp4" type="video/mp4"><track kind="captions" src="captions.vtt" srclang="en" label="English"></video>
+<p>Everything in the app, page by page, in 43 minutes. It was recorded in version 0.7.2, so newer versions can look a little different. Captions are in the player's menu.</p>
+<h2>Jump to a part</h2>
+<ol>
+<li><button type="button" data-t="5.00"><b>Welcome</b><span>0:05</span></button></li>
+<li><button type="button" data-t="93.67"><b>Around the app</b><span>1:33</span></button></li>
+<li><button type="button" data-t="225.57"><b>Mic and sound setup</b><span>3:45</span></button></li>
+<li><button type="button" data-t="391.33"><b>Making a beat</b><span>6:31</span></button></li>
+<li><button type="button" data-t="633.27"><b>Pad machine</b><span>10:33</span></button></li>
+<li><button type="button" data-t="742.47"><b>Rip a beat</b><span>12:22</span></button></li>
+<li><button type="button" data-t="827.67"><b>Lyrics</b><span>13:47</span></button></li>
+<li><button type="button" data-t="885.17"><b>Recording vocals</b><span>14:45</span></button></li>
+<li><button type="button" data-t="1058.77"><b>Editing in the timeline</b><span>17:38</span></button></li>
+<li><button type="button" data-t="1171.40"><b>Auto Tune</b><span>19:31</span></button></li>
+<li><button type="button" data-t="1284.17"><b>AI Session</b><span>21:24</span></button></li>
+<li><button type="button" data-t="1393.73"><b>Voice commands</b><span>23:13</span></button></li>
+<li><button type="button" data-t="1487.80"><b>The mixer</b><span>24:47</span></button></li>
+<li><button type="button" data-t="1559.63"><b>The plugins</b><span>25:59</span></button></li>
+<li><button type="button" data-t="1767.40"><b>AI Mix &amp; Master</b><span>29:27</span></button></li>
+<li><button type="button" data-t="1878.73"><b>Copy a sound</b><span>31:18</span></button></li>
+<li><button type="button" data-t="1942.13"><b>Saving, exporting, and stems</b><span>32:22</span></button></li>
+<li><button type="button" data-t="2001.77"><b>Live sessions</b><span>33:21</span></button></li>
+<li><button type="button" data-t="2162.93"><b>Discord and streaming</b><span>36:02</span></button></li>
+<li><button type="button" data-t="2245.10"><b>Reels</b><span>37:25</span></button></li>
+<li><button type="button" data-t="2306.57"><b>Make it yours</b><span>38:26</span></button></li>
+<li><button type="button" data-t="2390.07"><b>The extras</b><span>39:50</span></button></li>
+<li><button type="button" data-t="2502.93"><b>Good to know</b><span>41:42</span></button></li>
+</ol></main>
+<script>
+const v=document.getElementById('v'),b=[...document.querySelectorAll('button')];
+b.forEach(x=>x.addEventListener('click',()=>{v.currentTime=+x.dataset.t+.05;v.play();v.scrollIntoView({block:'center',behavior:'smooth'})}));
+v.addEventListener('timeupdate',()=>{let c=null;for(const x of b)if(v.currentTime>=+x.dataset.t)c=x;b.forEach(x=>x.classList.toggle('on',x===c))});
+</script></body></html>
