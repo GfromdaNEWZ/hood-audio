@@ -1,3 +1,7 @@
+<p align="center"><a href="https://gfromdanewz.github.io/hood-audio/"><img src="images/walkthrough.jpg" width="820" alt="Play the full Hood Audio walkthrough video"></a></p>
+
+<p align="center"><b><a href="https://gfromdanewz.github.io/hood-audio/">Watch the full walkthrough</a></b><br>Everything in the app, page by page, in 43 minutes. Recorded in version 0.7.2.</p>
+
 <p align="center"><img src="images/logo.png" width="220" alt="Hood Audio logo: the letters HA in a black hoodie with headphones, behind a studio mic"></p>
 
 <h1 align="center">Hood Audio</h1>
