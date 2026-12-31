@@ -39,9 +39,11 @@ There is no phone version.
 - [The AI engineer](#the-ai-engineer)
 - [Voice commands](#voice-commands)
 - [Auto Tune](#auto-tune)
+- [Voice coach and freestyles](#voice-coach-and-freestyles)
 - [Making beats](#making-beats)
 - [Pad machine and sampling](#pad-machine-and-sampling)
 - [Mixing, mastering and stems](#mixing-mastering-and-stems)
+- [Finishing your song](#finishing-your-song)
 - [All 22 plugins](#all-22-plugins)
 - [Live sessions](#live-sessions)
 - [OBS and Discord](#obs-and-discord)
@@ -139,6 +141,18 @@ A small meter beside "Listening" shows how loud your mic is, and the mic name ne
 
 Hear yourself tuned while you record, or add it later. Pick **Hard tune** for the robot sound, **Melodic rap**, **R&B smooth**, or **Barely there**. It can find the key of the song for you, and it shows the note you sing next to the note everyone hears.
 
+## Voice coach and freestyles
+
+![The vocal coach after a take](images/vocal-coach.jpg)
+
+- **Vocal coach.** After a take it shows where you were off beat, off key or hard to understand, lets you hear the spot, and sets up that line so you can sing it again.
+- **Find my key.** Sing low and high once. It learns your range and moves the beat to the key that fits you.
+- **Voice health.** Warm-ups before you record, and a gentle warning when your voice sounds strained. It is not medical advice.
+- **Freestyle catcher.** Turn it on and it holds the last 2, 5 or 10 minutes in memory, so you can save a freestyle you forgot to record. It is off until you turn it on, and a red sign shows while it listens.
+- **Freestyle to song.** Writes out your words, then sorts them into a verse and a hook on the beat. Fix any word and move any line.
+
+![A freestyle written out and sorted into lines](images/freestyle.jpg)
+
 ## Making beats
 
 - **Make me a beat** writes drums, bass, chords and a melody that fit together. Press it again until you like one, then swap any part.
@@ -172,6 +186,16 @@ Hear yourself tuned while you record, or add it later. Pick **Hard tune** for th
 - **Stems** saves every track as its own 24-bit WAV with one press. They all start together, so they line up in any other studio program.
 - **Import** beats, stems and vocals by picking or dropping files.
 - **Save the song** as WAV for stores or MP3 for friends.
+
+## Finishing your song
+
+![The Finish page](images/finish.jpg)
+
+- **Hear it anywhere.** Listen to your mix the way a car, a club, a phone speaker or earbuds would play it. Only what you hear changes, never the saved song.
+- **Song time machine.** Go back to how the song was on an earlier day. Going back never deletes anything. It starts keeping days once you have version 0.12.0.
+- **Hook finder.** Picks the best 15 seconds for TikTok, Reels and Shorts.
+- **Fan test.** Put two mixes behind a private link and let people vote without knowing which is which. The mixes come down when the test ends.
+- **Clean version.** Finds the curse words in your song and makes a radio edit with silence, a beep or the word backwards. Read the words and play it through before you send it out, because it can miss one.
 
 ## All 22 plugins
 
@@ -294,11 +318,13 @@ It finds the strongest part of your song and makes a vertical video for TikTok, 
 
 - **Songs save by themselves** in your Music folder, under Hood Audio.
 - **Songs you upload to copy or rip stay on your computer.**
+- **The new voice tools listen on your computer.** Freestyle to song and Clean version need a free download once, about 104 MB for each language. Only Fan test puts sound online, and only the two mixes you choose.
 - **Works offline.** Recording, beats, mixing, mastering, lyrics and voice commands need no internet. Live sessions, the globe, suggestions, Discord, scores, weather and updates do.
 - **Updates:** when a new version is out and you are online, the app tells you and asks first. Your version and an Update Hood Audio link are always at the bottom right. On a Mac you drag the new version into Applications yourself.
 
 ## What it does not do yet
 
+- The vocal coach, freestyle tools and clean version were tested with computer-made voices, not yet with real singers and rappers.
 - Plugins from other companies: VST3 only, not VST2 or AAX. They were tested on Windows with our own test plugins, not yet with ones from other companies, and not at all on a Mac.
 - It uses your computer's normal audio system, not ASIO. Some interfaces will have a little more delay than in a program with ASIO. The internet always adds some delay to talking in a join session, but every take is lined up with the beat.
 - It has not been tested with every mic and interface. If yours does not work, please say which one it is.
