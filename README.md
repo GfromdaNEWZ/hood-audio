@@ -1,11 +1,274 @@
-# Hood Audio
+<p align="center"><img src="images/logo.png" width="220" alt="Hood Audio logo: the letters HA in a black hoodie with headphones, behind a studio mic"></p>
 
-A recording studio for vocals and beats, made by [@GfromdaNEWZ](https://www.instagram.com/gfromdanewz).
+<h1 align="center">Hood Audio</h1>
 
-**[Download the newest version for Windows](https://github.com/GfromdaNEWZ/hood-audio/releases/latest/download/Hood-Audio-Setup.exe)**
+<p align="center">A full recording studio for vocals and beats, with an AI engineer built in.<br>Made by GfromdaNEWZ on <a href="https://www.instagram.com/gfromdanewz">Instagram</a> and <a href="https://www.tiktok.com/@gfromdanewz">TikTok</a>.</p>
 
-1. Open the file you downloaded. It installs only for you and needs no administrator password.
-2. The app is not code signed yet, so Windows may say the publisher is unknown. Only install it if you got it from this page.
-3. When a newer version comes out, Hood Audio tells you while you are online. Your songs are kept.
+## Download
 
-Hood Audio works without the internet. Live sessions, scores, weather and updates need it.
+| Your computer | Download |
+| --- | --- |
+| **Windows** | [Hood-Audio-Windows.zip](https://github.com/GfromdaNEWZ/hood-audio/releases/latest/download/Hood-Audio-Windows.zip), or [just the installer](https://github.com/GfromdaNEWZ/hood-audio/releases/latest/download/Hood-Audio-Setup.exe) |
+| **Mac with an M1 chip or newer** | [Hood-Audio-Mac-Apple-Silicon.zip](https://github.com/GfromdaNEWZ/hood-audio/releases/latest/download/Hood-Audio-Mac-Apple-Silicon.zip) |
+| **Mac with an Intel chip** | [Hood-Audio-Mac-Intel.zip](https://github.com/GfromdaNEWZ/hood-audio/releases/latest/download/Hood-Audio-Mac-Intel.zip) |
+
+**The Mac version has not been tried on a real Mac yet.** It needs macOS 13 or newer. If you try it, please say what works and what doesn't.
+
+### Install on Windows
+
+1. Right-click the zip and choose **Extract All**.
+2. Open **Hood-Audio-Setup.exe**. It installs only for you and needs no administrator password.
+3. Windows may say the publisher is unknown, because the app is not code signed yet. Only go on if you got it from this page.
+
+### Install on a Mac
+
+1. Open the zip and drag **Hood Audio** into **Applications**.
+2. Open it. Your Mac will likely say Apple could not check it, because the app is not signed with Apple yet. If you got it from this page and want to go on, open **System Settings**, **Privacy & Security**, scroll down and press **Open Anyway**.
+3. Press **Allow** when it asks to use your microphone.
+
+There is no phone version.
+
+## What is in it
+
+- [Recording](#recording)
+- [Mics and audio interfaces](#mics-and-audio-interfaces)
+- [The AI engineer](#the-ai-engineer)
+- [Voice commands](#voice-commands)
+- [Auto Tune](#auto-tune)
+- [Making beats](#making-beats)
+- [Pad machine and sampling](#pad-machine-and-sampling)
+- [Mixing, mastering and stems](#mixing-mastering-and-stems)
+- [All 22 plugins](#all-22-plugins)
+- [Live sessions](#live-sessions)
+- [OBS and Discord](#obs-and-discord)
+- [Lyrics and rhymes](#lyrics-and-rhymes)
+- [Reels](#reels)
+- [Make it look like yours](#make-it-look-like-yours)
+- [Extras](#extras)
+- [Your files, privacy and the internet](#your-files-privacy-and-the-internet)
+- [What it does not do yet](#what-it-does-not-do-yet)
+
+When it opens, Hood Audio asks what you are making. **Vocal** gets the mic ready and hides the drum pads. **Beat Maker** shows the pads and the step grid. **Sampler** shows the sample tools. You can also save a template of your own.
+
+![The template picker](images/templates.jpg)
+
+## Recording
+
+![The Studio page with a song laid out](images/studio.jpg)
+
+- **Press Record and perform.** A new song already has vocal and beat tracks set up. You get a count-in, and the take saves by itself.
+- **Level test.** Before your first take it listens to the room and your loudest line, and fixes the level.
+- **Song display.** The song name, time, bar, tempo and key show in green digital letters. Click the name or the tempo to change it.
+- **Punch in.** Mark the line you want to redo and press Punch. It starts one bar early, records only that part and stops.
+- **Every take is kept.** Record over the same spot as often as you like, then pick the best take, or a different one for each piece.
+- **Plugins in use.** A panel shows every plugin on your voice before and while you record.
+- **Record dry, hear it finished.** Your clean voice is what gets saved, so auto tune and effects can be changed later. If you want the effects recorded into the take, there is a button for it.
+- **Line up my recordings.** Measures the delay of your gear and puts every new take on the beat.
+
+## Mics and audio interfaces
+
+![Choosing what to record with](images/choose-mic.jpg)
+
+<sub>A test picture with a pretend interface.</sub>
+
+- **It asks what you are recording with.** If more than one mic or interface is connected, each one shows a moving bar, so you can see which one hears you.
+- **USB mics, headset mics and audio interfaces** all work, as long as your computer shows them as a sound input.
+- **Interfaces with more than two inputs** are supported, up to 32. Pick the input your mic is plugged into.
+- **On-screen interface.** Two mic channels with gain, tone and low cut, a big volume knob, meters, and speaker and headphone buttons, for people who do not own an interface.
+- **Set up my mic** shows how to plug in your mic and whether it needs 48V. The **48V check** listens and turns green when a studio mic comes alive. The power itself has to come from your real interface.
+- **If a mic comes unplugged,** the take is kept.
+
+## The AI engineer
+
+![An AI Session recording a hook](images/ai-session.jpg)
+
+- **AI Session** runs the whole recording for you. Pick the people and the parts. It counts you in, records, repeats takes, keeps the best one and mixes at the end. It can record other artists too.
+- **Live AI mix** works while you record. It fits the EQ, de-esser and compressors to your voice, takes away what hurts it and sits it over the beat. It stays on until you turn it off.
+- **AI Mix & Master** mixes and masters the whole song with one press. Everything it does shows up as normal plugins you can change, and Undo takes it all back.
+- **Copy a finished song.** Give it a finished song and it copies the loudness, tone, width and vocal level of the mix and master. It gets close, not identical.
+- **Copy a vocal.** Give it an artist's vocal and it builds a chain of plugins to match, ready to record through.
+- **Ask.** Type or say a question about the studio, and it walks you through the answer step by step.
+
+![The song after AI Mix and Master](images/mix-master.jpg)
+
+## Voice commands
+
+Say "AI" or "hey AI", then what you want. The listening happens on your computer.
+
+| Say | What happens |
+| --- | --- |
+| "AI engineering" | The AI runs the whole recording session |
+| "Record" | Starts recording |
+| "Stop recording" | Stops, and cuts those words off the take |
+| "Do it again" | Another take of the same part |
+| "Play it back" | Plays the song |
+| "Mix and master" | One-click AI mix and master |
+| "Next part", "Pause session", "Keep going", "Finish session" | Moves through an AI Session |
+| "AI, how do I use auto tune" | Answers a question about the studio |
+| "AI, what's the weather" | Time, temperature and conditions |
+
+## Auto Tune
+
+![The Auto Tune page](images/auto-tune.jpg)
+
+Hear yourself tuned while you record, or add it later. Pick **Hard tune** for the robot sound, **Melodic rap**, **R&B smooth**, or **Barely there**. It can find the key of the song for you, and it shows the note you sing next to the note everyone hears.
+
+## Making beats
+
+- **Make me a beat** writes drums, bass, chords and a melody that fit together. Press it again until you like one, then swap any part.
+- **16 styles:** Trap, Drill, Boom bap, R&B, Afrobeats, Dancehall, West Coast, Memphis, Jersey club, House, Lo-fi, Hip hop, Jazz, Japanese R&B, Japanese jazz and Pop.
+- **11 drum kits and 26 instruments,** including 808 bass, electric piano, strings, choir, sax, muted trumpet, koto, shamisen and shakuhachi. Some are played by real musicians.
+- **Real records.** 107 loops from records made between 1901 and 1921, from the Library of Congress National Jukebox. They are free to use, even in songs you sell.
+- **Your own sounds.** Add a folder of samples. Loops are matched to your tempo and key.
+- **Step grid and piano roll,** with swing, hat rolls and more than one pattern.
+- **Build the song** lays your beat out with an intro, verses, hooks and an outro.
+- **Start over** clears the beat and leaves your vocals alone.
+
+## Pad machine and sampling
+
+![The pad machine](images/pad-machine.jpg)
+
+- **16 pads and four banks,** played with the mouse, the keyboard or a USB pad controller.
+- **Chop** a sample into 8 or 16 pieces, or at every hit, and put them on the pads.
+- **Shape each pad:** pitch, start, end, pan, reverse, and pads that cut each other off.
+- **16 pitches** turns one sound into a melody. **16 levels** goes from soft to loud.
+- **Record** what you play, with note repeat for fast hats.
+- **Customize** its colors and lights. A picture shows how to use every part.
+
+**Rip a beat** takes the voice out of a song you upload and gives you the beat to loop or chop. It runs on your own computer. If you did not make the song, clear the sample before you release yours.
+
+![Taking the beat out of a song](images/rip-a-beat.jpg)
+
+## Mixing, mastering and stems
+
+- **Mixer** with a fader, pan, reverb and delay for every track.
+- **Mix styles and three loudness choices** for the master. You can also give it a song you like as the target.
+- **Stems** saves every track as its own 24-bit WAV with one press. They all start together, so they line up in any other studio program.
+- **Import** beats, stems and vocals by picking or dropping files.
+- **Save the song** as WAV for stores or MP3 for friends.
+
+## All 22 plugins
+
+![The Plugins page](images/plugins.jpg)
+
+Every plugin has a picture, presets, tips, and a plain explanation of what it does and how it works. They can all be used live while you record.
+
+There are ready-made vocal chains too: **Clean booth, Melodic rap, Hard tune, R&B silk** and **Stream voice**. You can also build your own plugin out of these parts and give it a name and a picture.
+
+#### Pitch
+
+| Plugin | What it does | Use it for |
+| --- | --- | --- |
+| **Hood Tune**<br>Auto tune | Pulls your voice onto the notes of the song. Set it fast for the hard, robotic sound or slow for a correction nobody notices. | Lead vocals, hooks, melodic rap and adlibs. Put it first in the chain so everything after it hears an in-tune voice. |
+| **Shape Shift**<br>Voice changer | Moves the pitch of a voice up or down, and separately changes how big or small the person sounds. | Deep intro voices, chipmunk hooks, demon doubles under a lead, disguised adlibs. |
+
+#### Dynamics
+
+| Plugin | What it does | Use it for |
+| --- | --- | --- |
+| **Doorman**<br>Noise gate | Turns the mic down when you are not performing, so room noise, fans and headphone bleed do not get in. | Vocals recorded in bedrooms, streaming mics, noisy samples. |
+| **Ess Tamer**<br>De-esser | Softens harsh S, T and SH sounds without dulling the rest of the voice. | Any vocal, above all bright mics and vocals that already went through a compressor or air boost. |
+| **Concrete FET**<br>Fast compressor | A very fast, aggressive compressor modeled on the idea of 1960s transistor studio units. It pins a vocal to the front of the song. | Rap vocals, energetic hooks, snares, bass, anything that needs attitude. |
+| **Velvet Opto**<br>Smooth compressor | A slow, gentle leveler. It evens out a performance so quiet words and loud words sit together, and you do not hear it work. | Sung vocals, bass, soft guitars. The classic move is Concrete FET first for peaks, then this for smoothness. |
+| **Crew Glue**<br>Bus compressor | Makes a group of sounds move together, so a mix feels like one record instead of separate tracks. | Drum tracks, the full beat, and the master. |
+
+#### EQ
+
+| Plugin | What it does | Use it for |
+| --- | --- | --- |
+| **Crystal EQ**<br>Clean EQ | A clean, precise equalizer for fixing problems. It adds no color of its own. | Removing rumble, mud, boxiness and harsh spots on anything. |
+| **Block Console**<br>Console EQ | A musical EQ with the feel of a big studio desk. Broad at small settings, focused at big ones. | Shaping drums, vocals and guitars when you want punch, not repair. |
+| **Silk Passive**<br>Tone EQ | A smooth, wide tone shaper in the spirit of 1950s tube program equalizers. It is hard to make it sound bad. | Air on vocals, weight on 808s and kicks, polish on a full mix. |
+
+#### Color
+
+| Plugin | What it does | Use it for |
+| --- | --- | --- |
+| **Basement Pre**<br>Mic preamp | The warmth and thickness of running a mic through a vintage preamp, from a hint of weight to full breakup. | First on a vocal that sounds thin, or on bass and drums that sound too clean. |
+| **Reel Heat**<br>Tape machine | The sound of recording to tape: rounder peaks, a fuller low end and a softer top. | Drums, the full beat, the master, lo-fi keys. |
+| **Skylight**<br>Exciter | Adds sparkle that was never recorded, so a dull mic sounds expensive. | Dull vocals, cheap mics, acoustic guitars, hats. |
+| **Phone Booth**<br>Telephone and lo-fi | Makes a voice sound like it is coming through a phone, a radio or a broken speaker. | Intros, adlibs, call and response, breakdowns. |
+
+#### Space
+
+| Plugin | What it does | Use it for |
+| --- | --- | --- |
+| **Steel Plate**<br>Plate reverb | A bright, dense reverb like the giant steel sheets studios hung in back rooms. The classic vocal reverb. | Lead vocals, snares, claps. |
+| **Room & Hall**<br>Room reverb | Puts a sound in a real-feeling place: a tight booth, a live room or a big hall. | Making dry vocals and drum sounds feel like they were recorded somewhere. |
+| **Echo Block**<br>Tape delay | Echoes that repeat in time with the beat and get darker as they fade. | Throws at the end of lines, wide adlibs, rhythm on synths. |
+
+#### Width
+
+| Plugin | What it does | Use it for |
+| --- | --- | --- |
+| **Wide Chorus**<br>Chorus | Thickens and widens a sound with a slow, watery shimmer. | Background vocals, keys, clean guitars, pads. |
+| **Stacker**<br>Vocal doubler | Fakes the sound of singing the same part three times, so one take sounds wide and stacked. | Hooks, adlibs, thin lead vocals. |
+| **Wide Load**<br>Stereo width | Makes a stereo sound wider or narrower, and keeps the bass in the center. | Beats, synths, backing vocals, the master. |
+
+#### Mastering
+
+| Plugin | What it does | Use it for |
+| --- | --- | --- |
+| **Three Way**<br>Multiband compressor | Three compressors in one: lows, mids and highs are each controlled on their own. | The master, and full beats you downloaded as one file. |
+| **Ceiling**<br>Limiter | The last step. It makes the song loud and guarantees it never clips. | Last on the master. Also handy on wild drum tracks. |
+
+![A plugin opened up](images/plugin-details.jpg)
+
+## Live sessions
+
+![A live session with three people on camera](images/live-session.jpg)
+
+- **Record someone who is somewhere else.** Send them a room code. They hear your song in time and are recorded on their own computer, then the full-quality take lands on your track. They need Hood Audio too.
+- **Beat session.** You and a friend work on the same beat at once.
+- **Cameras, talk and chat** for everyone in the room.
+- **See who is in.** Names show at the top and blink when someone joins. You choose who to let in.
+- **The AI can run it.** Start an AI Session for your guests.
+
+## OBS and Discord
+
+- **OBS:** press Send my mic, copy the address, and add it in OBS as a Browser source. Your viewers hear your voice with your plugins on it.
+- **Discord invites:** connect your server and send the room code to a channel with one press.
+- **Discord calls:** use your mixed mic in Discord or Zoom with a free virtual audio cable.
+
+## Lyrics and rhymes
+
+![The Lyrics page with rhymes](images/lyrics.jpg)
+
+Write your lyrics next to a rhyming dictionary with exact and close rhymes. It counts the syllables in every line. Your words stay on screen while you record.
+
+## Reels
+
+![The Reels page](images/reels.jpg)
+
+It finds the strongest part of your song and makes a vertical video for TikTok, Instagram Reels and YouTube Shorts. Add a photo, your words on screen, and one of four styles.
+
+## Make it look like yours
+
+![Color and light settings](images/colors.jpg)
+
+- Put your own photos behind the studio, the top bar, the mixer or the plugins.
+- Change the color of the digital letters, the buttons and the background, or pick a ready-made look.
+- Turn on LED lights around the screen that flash with the beat.
+- Drag the tabs on the left into the order you like.
+
+## Extras
+
+- **Help everywhere.** Hover over anything to see what it does. The Ask page has step-by-step guides that point at the right button.
+- **Live scores** on a scrolling digital screen, with player stats and a tracker for your parlay picks. It only follows the stats and never places bets.
+- **Clock and weather** for your city, starting on US Eastern time.
+- **World globe** with a real map.
+- **Suggest** page to say what you want next.
+
+## Your files, privacy and the internet
+
+- **Songs save by themselves** in your Music folder, under Hood Audio.
+- **Songs you upload to copy or rip stay on your computer.**
+- **Works offline.** Recording, beats, mixing, mastering, lyrics and voice commands need no internet. Live sessions, Discord, scores, weather and updates do.
+- **Updates:** when a new version is out and you are online, the app tells you and asks first. On a Mac you drag the new version into Applications yourself.
+
+## What it does not do yet
+
+- It cannot load plugins from other companies (VST or AU).
+- It uses your computer's normal audio system, not ASIO. Some interfaces will have a little more delay than in a program with ASIO.
+- The globe does not show other people yet, because that needs an online server.
+- It has not been tested with every mic and interface. If yours does not work, please say which one it is.
