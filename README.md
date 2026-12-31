@@ -97,7 +97,9 @@ When it opens, Hood Audio asks what you are making. **Vocal** gets the mic ready
 
 ## Voice commands
 
-Say "AI" or "hey AI", then what you want. The listening happens on your computer.
+Say "AI" or "hey AI", then what you want. A soft sound and a "Yes?" tell you it heard you. The listening happens on your computer.
+
+A small meter beside "Listening" shows how loud your mic is, and the mic name next to it lets you switch mics. If the mic is almost silent, the app tells you. The commands are in English, also when the app is in Spanish.
 
 | Say | What happens |
 | --- | --- |
@@ -257,6 +259,8 @@ It finds the strongest part of your song and makes a vertical video for TikTok, 
 
 ## Extras
 
+- **English and Spanish.** English is the default. Click the language name at the bottom to switch. The AI speaks Spanish too. If your computer has no Spanish voice, the app offers a free one to download. The Spanish was translated by computer and then corrected, so tell us if a word is off.
+- **Opening sound.** Hood Audio opens with a burst of shots. You can switch it off or use a sound of your own in Settings, App.
 - **Help everywhere.** Hover over anything to see what it does. The Ask page has step-by-step guides that point at the right button.
 - **Live scores** on a scrolling digital screen, with player stats and a tracker for your parlay picks. It only follows the stats and never places bets.
 - **Clock and weather** for your city, starting on US Eastern time.
