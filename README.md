@@ -68,6 +68,8 @@ When it opens, Hood Audio asks what you are making. **Vocal** gets the mic ready
 - **Plugins in use.** A panel shows every plugin on your voice before and while you record.
 - **Record dry, hear it finished.** Your clean voice is what gets saved, so auto tune and effects can be changed later. If you want the effects recorded into the take, there is a button for it.
 - **Line up my recordings.** Measures the delay of your gear and puts every new take on the beat.
+- **As little delay as possible.** While you sing, your voice goes straight to your headphones, and Auto Tune runs in a fast form. The app uses the shortest delay your computer allows and steps back by itself if the sound breaks up. Use wired headphones, because Bluetooth always sounds late.
+- **Plugins from other companies.** Use VST3 effects and instruments. Open Plugins, Manage and add, and press Find my plugins. Each one runs beside the app, so your song stays safe if a plugin crashes.
 
 ## Mics and audio interfaces
 
@@ -276,6 +278,6 @@ It finds the strongest part of your song and makes a vertical video for TikTok, 
 
 ## What it does not do yet
 
-- It cannot load plugins from other companies (VST or AU).
-- It uses your computer's normal audio system, not ASIO. Some interfaces will have a little more delay than in a program with ASIO.
+- Plugins from other companies: VST3 only, not VST2 or AAX. They were tested on Windows with our own test plugins, not yet with ones from other companies, and not at all on a Mac.
+- It uses your computer's normal audio system, not ASIO. Some interfaces will have a little more delay than in a program with ASIO. The internet always adds some delay to talking in a join session, but every take is lined up with the beat.
 - It has not been tested with every mic and interface. If yours does not work, please say which one it is.
