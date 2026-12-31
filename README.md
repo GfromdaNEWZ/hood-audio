@@ -256,19 +256,18 @@ It finds the strongest part of your song and makes a vertical video for TikTok, 
 - **Help everywhere.** Hover over anything to see what it does. The Ask page has step-by-step guides that point at the right button.
 - **Live scores** on a scrolling digital screen, with player stats and a tracker for your parlay picks. It only follows the stats and never places bets.
 - **Clock and weather** for your city, starting on US Eastern time.
-- **World globe** with a real map.
-- **Suggest** page to say what you want next.
+- **Live globe** with a real map of the world. Turn on Show me, and others see your stage name and country while the app is open. It is off until you turn it on.
+- **Suggest** page that sends your ideas and problems straight to GfromdaNEWZ. Written offline, they go out when you are back online.
 
 ## Your files, privacy and the internet
 
 - **Songs save by themselves** in your Music folder, under Hood Audio.
 - **Songs you upload to copy or rip stay on your computer.**
-- **Works offline.** Recording, beats, mixing, mastering, lyrics and voice commands need no internet. Live sessions, Discord, scores, weather and updates do.
+- **Works offline.** Recording, beats, mixing, mastering, lyrics and voice commands need no internet. Live sessions, the globe, suggestions, Discord, scores, weather and updates do.
 - **Updates:** when a new version is out and you are online, the app tells you and asks first. On a Mac you drag the new version into Applications yourself.
 
 ## What it does not do yet
 
 - It cannot load plugins from other companies (VST or AU).
 - It uses your computer's normal audio system, not ASIO. Some interfaces will have a little more delay than in a program with ASIO.
-- The globe does not show other people yet, because that needs an online server.
 - It has not been tested with every mic and interface. If yours does not work, please say which one it is.
