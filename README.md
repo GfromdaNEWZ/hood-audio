@@ -254,6 +254,7 @@ There are ready-made vocal chains too: **Clean booth, Melodic rap, Hard tune, R&
 
 - **OBS:** press Send my mic, copy the address, and add it in OBS as a Browser source. Your viewers hear your voice with your plugins on it.
 - **Discord invites:** connect your server and send the room code to a channel with one press.
+- **Deafen:** Discord and the people in your live session go silent by themselves while you record, so party chat stays out of your takes. There is a button for it at the top, or press Ctrl Shift D. On a Mac it only silences the live session.
 - **Discord calls:** use your mixed mic in Discord or Zoom with a free virtual audio cable.
 
 ## Lyrics and rhymes
