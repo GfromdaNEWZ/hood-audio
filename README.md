@@ -44,9 +44,9 @@ There is no phone version.
 - [Pad machine and sampling](#pad-machine-and-sampling)
 - [Mixing, mastering and stems](#mixing-mastering-and-stems)
 - [Finishing your song](#finishing-your-song)
-- [All 22 plugins](#all-22-plugins)
+- [All 29 plugins](#all-29-plugins)
 - [Live sessions](#live-sessions)
-- [OBS and Discord](#obs-and-discord)
+- [OBS and calls](#obs-and-calls)
 - [Lyrics and rhymes](#lyrics-and-rhymes)
 - [Reels](#reels)
 - [Make it look like yours](#make-it-look-like-yours)
@@ -84,7 +84,7 @@ When it opens, Hood Audio asks what you are making. **Vocal** gets the mic ready
 - **USB mics, headset mics and audio interfaces** all work, as long as your computer shows them as a sound input.
 - **Interfaces with more than two inputs** are supported, up to 32. Pick the input your mic is plugged into.
 - **Eight on-screen interfaces,** for people who do not own one. Each has its own sound, controls and a page that explains how to use it. What it does is saved in the take, like on a real interface.
-- **Set up my mic** shows how to plug in your mic and whether it needs 48V. The **48V check** listens and turns green when a studio mic comes alive. The power itself has to come from your real interface.
+- **Set up my mic** shows how to plug in your mic and whether it needs 48V. The **Is 48V on?** button listens and turns green when a studio mic comes alive. The power itself has to come from your real interface.
 - **If a mic comes unplugged,** the take is kept.
 
 ![The Interfaces page](images/interfaces.jpg)
@@ -113,7 +113,11 @@ When it opens, Hood Audio asks what you are making. **Vocal** gets the mic ready
 - **AI Mix & Master** mixes and masters the whole song with one press. Everything it does shows up as normal plugins you can change, and Undo takes it all back.
 - **Copy a finished song.** Give it a finished song and it copies the loudness, tone, width and vocal level of the mix and master. It gets close, not identical.
 - **Copy a vocal.** Give it an artist's vocal and it builds a chain of plugins to match, ready to record through.
+- **It does what you ask.** Say "AI, turn the vocals up", "AI, add reverb to my vocals" or "AI, make the lights blue", or type it on the Ask page. Undo takes it back. It asks first before it deletes something.
+- **Record by bars.** The AI asks if you want to record 2, 4, 6 or 8 bars at a time. Answer out loud or press a number.
 - **Ask.** Type or say a question about the studio, and it walks you through the answer step by step.
+
+![AI engineering asks how many bars](images/bars.jpg)
 
 ![The song after AI Mix and Master](images/mix-master.jpg)
 
@@ -158,7 +162,11 @@ Hear yourself tuned while you record, or add it later. Pick **Hard tune** for th
 - **Make me a beat** writes drums, bass, chords and a melody that fit together. Press it again until you like one, then swap any part.
 - **16 styles:** Trap, Drill, Boom bap, R&B, Afrobeats, Dancehall, West Coast, Memphis, Jersey club, House, Lo-fi, Hip hop, Jazz, Japanese R&B, Japanese jazz and Pop.
 - **11 drum kits and 26 instruments,** including 808 bass, electric piano, strings, choir, sax, muted trumpet, koto, shamisen and shakuhachi. Some are played by real musicians.
+
+![The Samples tab](images/samples.jpg)
+
 - **Real records.** 107 loops from records made between 1901 and 1921, from the Library of Congress National Jukebox. They are free to use, even in songs you sell.
+- **Free samples.** 214 loops, 158 hits and effects, and 221 vocals. They follow the key of your song, and you can use them in songs you sell.
 - **Your own sounds.** Add a folder of samples. Loops are matched to your tempo and key.
 - **Step grid and piano roll,** with swing, hat rolls and more than one pattern.
 - **Build the song** lays your beat out with an intro, verses, hooks and an outro.
@@ -197,11 +205,13 @@ Hear yourself tuned while you record, or add it later. Pick **Hard tune** for th
 - **Fan test.** Put two mixes behind a private link and let people vote without knowing which is which. The mixes come down when the test ends.
 - **Clean version.** Finds the curse words in your song and makes a radio edit with silence, a beep or the word backwards. Read the words and play it through before you send it out, because it can miss one.
 
-## All 22 plugins
+## All 29 plugins
 
 ![The Plugins page](images/plugins.jpg)
 
 Every plugin has a picture, presets, tips, and a plain explanation of what it does and how it works. They can all be used live while you record.
+
+**Save your own chain.** Say "AI, save my vocal chain as Midnight", and "AI, load Midnight" brings it back on any song.
 
 There are ready-made vocal chains too: **Clean booth, Melodic rap, Hard tune, R&B silk** and **Stream voice**. You can also build your own plugin out of these parts and give it a name and a picture.
 
@@ -211,6 +221,14 @@ There are ready-made vocal chains too: **Clean booth, Melodic rap, Hard tune, R&
 | --- | --- | --- |
 | **Hood Tune**<br>Auto tune | Pulls your voice onto the notes of the song. Set it fast for the hard, robotic sound or slow for a correction nobody notices. | Lead vocals, hooks, melodic rap and adlibs. Put it first in the chain so everything after it hears an in-tune voice. |
 | **Shape Shift**<br>Voice changer | Moves the pitch of a voice up or down, and separately changes how big or small the person sounds. | Deep intro voices, chipmunk hooks, demon doubles under a lead, disguised adlibs. |
+| **Hood Tune Pro**<br>Pro auto tune | Lets you pick the exact notes, keep or add vibrato, and stack up to four harmonies. | When you want full control over the tuning. |
+| **Easy Tune**<br>One knob auto tune | One knob, from a light touch to robot. | Quick takes and first tries. |
+| **Slide Tune**<br>Gliding auto tune | Glides from note to note instead of snapping. | Smooth, melodic hooks. |
+| **Crew Harmony**<br>Harmony maker | Adds up to four singers in the key of the song. | Hooks and backing vocals. |
+| **Retro Tune**<br>Late 90s auto tune | Hard, stepped tuning. | Dance and throwback vocals. |
+| **Chrome Vox**<br>Robot voice | Turns your voice into a robot that plays the notes or chords. | Intros, hooks and breakdowns. |
+
+These tuners are Hood Audio's own. If you own another company's auto tune as a VST3, you can load that too.
 
 #### Dynamics
 
@@ -238,6 +256,7 @@ There are ready-made vocal chains too: **Clean booth, Melodic rap, Hard tune, R&
 | **Reel Heat**<br>Tape machine | The sound of recording to tape: rounder peaks, a fuller low end and a softer top. | Drums, the full beat, the master, lo-fi keys. |
 | **Skylight**<br>Exciter | Adds sparkle that was never recorded, so a dull mic sounds expensive. | Dull vocals, cheap mics, acoustic guitars, hats. |
 | **Phone Booth**<br>Telephone and lo-fi | Makes a voice sound like it is coming through a phone, a radio or a broken speaker. | Intros, adlibs, call and response, breakdowns. |
+| **Blank Tape**<br>Cassette with no music | Tape hiss, a low hum, the motor and the reels. | Intros, outros, lo-fi beats and skits. |
 
 #### Space
 
@@ -274,10 +293,10 @@ There are ready-made vocal chains too: **Clean booth, Melodic rap, Hard tune, R&
 - **See who is in.** Names show at the top and blink when someone joins. You choose who to let in.
 - **The AI can run it.** Start an AI Session for your guests.
 
-## OBS and Discord
+## OBS and calls
 
 - **OBS:** press Send my mic, copy the address, and add it in OBS as a Browser source. Your viewers hear your voice with your plugins on it.
-- **Discord invites:** connect your server and send the room code to a channel with one press.
+- **Discord:** share your screen from Discord to let people watch, and turn on the sound for the share.
 - **Deafen:** Discord and the people in your live session go silent by themselves while you record, so party chat stays out of your takes. There is a button for it at the top, or press Ctrl Shift D. On a Mac it only silences the live session.
 - **Discord calls:** use your mixed mic in Discord or Zoom with a free virtual audio cable.
 
@@ -291,7 +310,7 @@ Write your lyrics next to a rhyming dictionary with exact and close rhymes. It c
 
 ![The Reels page](images/reels.jpg)
 
-It finds the strongest part of your song and makes a vertical video for TikTok, Instagram Reels and YouTube Shorts. Add a photo, your words on screen, and one of four styles.
+It finds the strongest part of your song and makes a video for TikTok, Instagram Reels and YouTube Shorts. Pick from many moving visuals that follow the music, then change the colors, the effects, the words and the shape. You can add your own photos and save a look you like.
 
 ## Make it look like yours
 
@@ -299,17 +318,25 @@ It finds the strongest part of your song and makes a vertical video for TikTok, 
 
 - Put your own photos behind the studio, the top bar, the mixer or the plugins.
 - Change the color of the digital letters, the buttons and the background, or pick a ready-made look.
-- Turn on LED lights with one button. Each press switches to the next light mode, then off. They cover the whole screen without making it hard to read, or only the parts you pick, in seven styles.
+- Turn on LED lights with one button. Each press switches to the next light mode, then off. The round button beside it picks the color. The lights cover the whole screen without making it hard to read, or only the parts you pick, in seven styles.
 - Drag the tabs on the left into the order you like.
 
 ![LED lights over the whole screen](images/lights.jpg)
 
 ## Extras
 
+![The Glossary answering a question](images/glossary.jpg)
+
 - **English and Spanish.** English is the default. Click the language name at the bottom to switch. The AI speaks Spanish too. If your computer has no Spanish voice, the app offers a free one to download. The Spanish was translated by computer and then corrected, so tell us if a word is off.
 - **Opening sound.** Hood Audio opens with a burst of shots. You can switch it off or use a sound of your own in Settings, App.
 - **Help everywhere.** Hover over anything to see what it does. The Ask page has step-by-step guides that point at the right button.
+- **Glossary.** Look up anything in the app, or type a whole question. It shows you where the thing is.
+- **What is new.** After an update, a screen shows what changed.
+- **Team and player stats.** Points by team and by player, and who plays, with neon column words in the colors you pick.
 - **Live scores** on a scrolling digital screen, with player stats and a tracker for your parlay picks. Pick which games show on the screen. It only follows the stats and never places bets.
+
+![Points by team with neon colors](images/stats.jpg)
+
 - **Clock and weather** for your city, starting on US Eastern time.
 - **Live globe** with a real map of the world. Turn on Show me, and others see your stage name, your city and state, and your country while the app is open. Never your exact spot. It is off until you turn it on.
 - **Suggest** page that sends your ideas and problems straight to GfromdaNEWZ. Written offline, they go out when you are back online.
@@ -319,12 +346,12 @@ It finds the strongest part of your song and makes a vertical video for TikTok, 
 - **Songs save by themselves** in your Music folder, under Hood Audio.
 - **Songs you upload to copy or rip stay on your computer.**
 - **The new voice tools listen on your computer.** Freestyle to song and Clean version need a free download once, about 104 MB for each language. Only Fan test puts sound online, and only the two mixes you choose.
-- **Works offline.** Recording, beats, mixing, mastering, lyrics and voice commands need no internet. Live sessions, the globe, suggestions, Discord, scores, weather and updates do.
+- **Works offline.** Recording, beats, mixing, mastering, lyrics and voice commands need no internet. Live sessions, the globe, suggestions, scores, weather and updates do.
 - **Updates:** when a new version is out and you are online, the app tells you and asks first. Your version and an Update Hood Audio link are always at the bottom right. On a Mac you drag the new version into Applications yourself.
 
 ## What it does not do yet
 
 - The vocal coach, freestyle tools and clean version were tested with computer-made voices, not yet with real singers and rappers.
 - Plugins from other companies: VST3 only, not VST2 or AAX. They were tested on Windows with our own test plugins, not yet with ones from other companies, and not at all on a Mac.
-- It uses your computer's normal audio system, not ASIO. Some interfaces will have a little more delay than in a program with ASIO. The internet always adds some delay to talking in a join session, but every take is lined up with the beat.
+- It uses your computer's normal audio system. On Windows you can also try your interface's own ASIO driver in Settings, Audio. That is new and has not been tried with a real interface yet. The internet always adds some delay to talking in a join session, but every take is lined up with the beat.
 - It has not been tested with every mic and interface. If yours does not work, please say which one it is.
