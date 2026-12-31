@@ -275,7 +275,7 @@ It finds the strongest part of your song and makes a vertical video for TikTok, 
 
 - Put your own photos behind the studio, the top bar, the mixer or the plugins.
 - Change the color of the digital letters, the buttons and the background, or pick a ready-made look.
-- Turn on LED lights with one button. They can cover the whole screen or only the parts you pick, in seven styles.
+- Turn on LED lights with one button. Each press switches to the next light mode, then off. They cover the whole screen without making it hard to read, or only the parts you pick, in seven styles.
 - Drag the tabs on the left into the order you like.
 
 ![LED lights over the whole screen](images/lights.jpg)
