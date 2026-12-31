@@ -69,7 +69,8 @@ When it opens, Hood Audio asks what you are making. **Vocal** gets the mic ready
 - **Record dry, hear it finished.** Your clean voice is what gets saved, so auto tune and effects can be changed later. If you want the effects recorded into the take, there is a button for it.
 - **Line up my recordings.** Measures the delay of your gear and puts every new take on the beat.
 - **As little delay as possible.** While you sing, your voice goes straight to your headphones, and Auto Tune runs in a fast form. The app uses the shortest delay your computer allows and steps back by itself if the sound breaks up. Use wired headphones, because Bluetooth always sounds late.
-- **Plugins from other companies.** Use VST3 effects and instruments. Open Plugins, Manage and add, and press Find my plugins. Each one runs beside the app, so your song stays safe if a plugin crashes.
+- **Plugins from other companies.** Use VST3 effects and instruments. Open Plugins, Upload your own, and drop in the .vst3 or the .zip you downloaded, or let the app search your computer. Each one runs beside the app, so your song stays safe if a plugin crashes.
+- **Plugin troubleshooter.** If a plugin will not load, press Check. It looks for the usual causes, such as a Mac or 32-bit copy, a broken download or a missing Microsoft part, tells you what to do, and fixes what it can by itself.
 
 ## Mics and audio interfaces
 
@@ -80,15 +81,32 @@ When it opens, Hood Audio asks what you are making. **Vocal** gets the mic ready
 - **It asks what you are recording with.** If more than one mic or interface is connected, each one shows a moving bar, so you can see which one hears you.
 - **USB mics, headset mics and audio interfaces** all work, as long as your computer shows them as a sound input.
 - **Interfaces with more than two inputs** are supported, up to 32. Pick the input your mic is plugged into.
-- **On-screen interface.** Two mic channels with gain, tone and low cut, a big volume knob, meters, and speaker and headphone buttons, for people who do not own an interface.
+- **Eight on-screen interfaces,** for people who do not own one. Each has its own sound, controls and a page that explains how to use it. What it does is saved in the take, like on a real interface.
 - **Set up my mic** shows how to plug in your mic and whether it needs 48V. The **48V check** listens and turns green when a studio mic comes alive. The power itself has to come from your real interface.
 - **If a mic comes unplugged,** the take is kept.
 
+![The Interfaces page](images/interfaces.jpg)
+
+| Interface | Best for |
+| --- | --- |
+| **Hood Two** | Anything, with a choice of preamp. The one you start with. |
+| **Brickhouse 2** | Clean, bright vocals with no fuss |
+| **Slow Burn** | Warm, smooth singing |
+| **Board Room** | A finished sound while you record |
+| **Cypher 8** | A room full of people |
+| **On Air** | Streaming, talking and podcasts |
+| **Pocket 1** | People without a studio mic yet |
+| **Back Porch** | Guitar or bass without an amp, with a tuner |
+
 ## The AI engineer
 
-![An AI Session recording a hook](images/ai-session.jpg)
+![Starting an AI Session](images/ai-session.jpg)
 
-- **AI Session** runs the whole recording for you. Pick the people and the parts. It counts you in, records, repeats takes, keeps the best one and mixes at the end. It can record other artists too.
+- **AI Session does everything.** Press it, or say "AI engineering", and all you do is perform. It finds the mic that hears you, sets your level, makes a beat if you have none, counts you in, records each part, keeps the best takes, then mixes, masters and saves the song. You can also choose the people and the parts yourself.
+- **Song check.** Upload a finished song. The AI tells you what holds it back, where it happens and what to try, and it can make an improved version. The song stays on your computer.
+
+![Song check with its advice](images/song-check.jpg)
+
 - **Live AI mix** works while you record. It fits the EQ, de-esser and compressors to your voice, takes away what hurts it and sits it over the beat. It stays on until you turn it off.
 - **AI Mix & Master** mixes and masters the whole song with one press. Everything it does shows up as normal plugins you can change, and Undo takes it all back.
 - **Copy a finished song.** Give it a finished song and it copies the loudness, tone, width and vocal level of the mix and master. It gets close, not identical.
@@ -256,17 +274,19 @@ It finds the strongest part of your song and makes a vertical video for TikTok, 
 
 - Put your own photos behind the studio, the top bar, the mixer or the plugins.
 - Change the color of the digital letters, the buttons and the background, or pick a ready-made look.
-- Turn on LED lights around the screen that flash with the beat.
+- Turn on LED lights with one button. They can cover the whole screen or only the parts you pick, in seven styles.
 - Drag the tabs on the left into the order you like.
+
+![LED lights over the whole screen](images/lights.jpg)
 
 ## Extras
 
 - **English and Spanish.** English is the default. Click the language name at the bottom to switch. The AI speaks Spanish too. If your computer has no Spanish voice, the app offers a free one to download. The Spanish was translated by computer and then corrected, so tell us if a word is off.
 - **Opening sound.** Hood Audio opens with a burst of shots. You can switch it off or use a sound of your own in Settings, App.
 - **Help everywhere.** Hover over anything to see what it does. The Ask page has step-by-step guides that point at the right button.
-- **Live scores** on a scrolling digital screen, with player stats and a tracker for your parlay picks. It only follows the stats and never places bets.
+- **Live scores** on a scrolling digital screen, with player stats and a tracker for your parlay picks. Pick which games show on the screen. It only follows the stats and never places bets.
 - **Clock and weather** for your city, starting on US Eastern time.
-- **Live globe** with a real map of the world. Turn on Show me, and others see your stage name and country while the app is open. It is off until you turn it on.
+- **Live globe** with a real map of the world. Turn on Show me, and others see your stage name, your city and state, and your country while the app is open. Never your exact spot. It is off until you turn it on.
 - **Suggest** page that sends your ideas and problems straight to GfromdaNEWZ. Written offline, they go out when you are back online.
 
 ## Your files, privacy and the internet
@@ -274,7 +294,7 @@ It finds the strongest part of your song and makes a vertical video for TikTok, 
 - **Songs save by themselves** in your Music folder, under Hood Audio.
 - **Songs you upload to copy or rip stay on your computer.**
 - **Works offline.** Recording, beats, mixing, mastering, lyrics and voice commands need no internet. Live sessions, the globe, suggestions, Discord, scores, weather and updates do.
-- **Updates:** when a new version is out and you are online, the app tells you and asks first. On a Mac you drag the new version into Applications yourself.
+- **Updates:** when a new version is out and you are online, the app tells you and asks first. Your version and an Update Hood Audio link are always at the bottom right. On a Mac you drag the new version into Applications yourself.
 
 ## What it does not do yet
 
