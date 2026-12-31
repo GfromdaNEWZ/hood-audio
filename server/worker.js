@@ -1,5 +1,6 @@
 // Hood Audio online: the live globe and the suggestions inbox. One Cloudflare Worker, two Durable Objects.
-// Globe: a stage name and a country, both sent by choice, kept only while that person is connected.
+// Globe: a stage name, a country, and a city and state, all sent by choice, kept only while that person is connected.
+// The city comes from Cloudflare's own guess for the connection, or from what the person typed. Its position is rounded to about 10 km, so it never marks a home.
 // Inbox: the words someone chose to send, the app version and the kind of computer. No names, accounts or IP addresses are stored.
 import { DurableObject } from 'cloudflare:workers';
 const OPEN = { 'access-control-allow-origin': '*', 'access-control-allow-methods': 'POST', 'access-control-allow-headers': 'content-type' };
@@ -14,18 +15,21 @@ export default {
   },
 };
 
+const word = (s) => String(s || '').replace(/[^\p{L}\p{M}\p{N} .,'’()-]/gu, '').trim().slice(0, 40);
+/** A city and state, with a rounded position. Anything finer than about 10 km is thrown away here, whatever was sent. */
+export const spot = (l) => { const y = word(l?.y), a = l?.a, o = l?.o; return y && Number.isFinite(a) && Number.isFinite(o) && Math.abs(a) <= 90 && Math.abs(o) <= 180 ? { y, s: word(l.s), a: Math.round(a * 10) / 10, o: Math.round(o * 10) / 10 } : null; };
 export class Room extends DurableObject {
   constructor(c, e) { super(c, e); c.setWebSocketAutoResponse(new WebSocketRequestResponsePair('ping', 'pong')); }
-  fetch() {
+  fetch(q) {
     if (this.ctx.getWebSockets().length >= 5000) return new Response('full', { status: 503 });
-    const [a, b] = Object.values(new WebSocketPair()); this.ctx.acceptWebSocket(b); b.serializeAttachment({ id: crypto.randomUUID().slice(0, 8), m: 0, at: 0 }); b.send(this.list());
+    const [a, b] = Object.values(new WebSocketPair()); this.ctx.acceptWebSocket(b); b.serializeAttachment({ id: crypto.randomUUID().slice(0, 8), m: 0, at: 0 }); b.send(this.list()); const f = q.cf || {}, y = spot({ y: f.city, s: f.region, a: +f.latitude, o: +f.longitude }); if (y && /^[A-Z]{2}$/.test(f.country || '')) b.send(JSON.stringify({ t: 'you', c: f.country, l: y }));
     return new Response(null, { status: 101, webSocket: a });
   }
-  list() { const l = []; for (const w of this.ctx.getWebSockets()) { if (w.readyState !== 1) continue; const d = w.deserializeAttachment(); if (d?.c) l.push([d.id, d.n, d.c]); if (l.length >= 1000) break; } return JSON.stringify({ t: 'all', l }); }
+  list() { const l = []; for (const w of this.ctx.getWebSockets()) { if (w.readyState !== 1) continue; const d = w.deserializeAttachment(); if (d?.c) l.push(d.l ? [d.id, d.n, d.c, d.l.y, d.l.s, d.l.a, d.l.o] : [d.id, d.n, d.c]); if (l.length >= 1000) break; } return JSON.stringify({ t: 'all', l }); }
   async webSocketMessage(w, m) {
     const d = w.deserializeAttachment(), now = Date.now(); if (now - d.at > 60000) { d.at = now; d.m = 0; } if (++d.m > 30) return w.close(1008, 'too many messages'); w.serializeAttachment(d);
     if (typeof m !== 'string' || m.length > 300) return; let q; try { q = JSON.parse(m); } catch { return; }
-    if (q?.t === 'me' && /^[A-Z]{2}$/.test(q.c)) { d.c = q.c; d.n = String(q.n || '').replace(/[^\p{L}\p{M}\p{N} .,_$&'’@!-]/gu, '').trim().slice(0, 24); } else if (q?.t === 'hide') { delete d.c; delete d.n; } else return;
+    if (q?.t === 'me' && /^[A-Z]{2}$/.test(q.c)) { d.c = q.c; d.n = String(q.n || '').replace(/[^\p{L}\p{M}\p{N} .,_$&'’@!-]/gu, '').trim().slice(0, 24); d.l = spot(q.l) || undefined; } else if (q?.t === 'hide') { delete d.c; delete d.n; delete d.l; } else return;
     w.serializeAttachment(d); await this.soon();
   }
   async webSocketClose(w, code) { try { w.close(code === 1005 || code === 1006 ? 1000 : code); } catch {} await this.soon(); }
