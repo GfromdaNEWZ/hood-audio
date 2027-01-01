@@ -44,7 +44,7 @@ There is no phone version.
 - [Pad machine and sampling](#pad-machine-and-sampling)
 - [Mixing, mastering and stems](#mixing-mastering-and-stems)
 - [Finishing your song](#finishing-your-song)
-- [All 29 plugins](#all-29-plugins)
+- [All 44 plugins](#all-44-plugins)
 - [Live sessions](#live-sessions)
 - [OBS and calls](#obs-and-calls)
 - [Lyrics and rhymes](#lyrics-and-rhymes)
@@ -83,7 +83,7 @@ When it opens, Hood Audio asks what you are making. **Vocal** gets the mic ready
 - **It asks what you are recording with.** If more than one mic or interface is connected, each one shows a moving bar, so you can see which one hears you.
 - **USB mics, headset mics and audio interfaces** all work, as long as your computer shows them as a sound input.
 - **Interfaces with more than two inputs** are supported, up to 32. Pick the input your mic is plugged into.
-- **Fourteen on-screen interfaces,** for people who do not own one. Each has its own sound, controls and a page that explains how to use it. What it does is saved in the take, like on a real interface.
+- **Fourteen on-screen interfaces,** for people who do not own one. Click one to turn it on, and click it again to turn it off. Each has its own sound, controls and a page that explains how to use it. What it does is saved in the take, like on a real interface.
 - **Set up my mic** shows how to plug in your mic and whether it needs 48V. The **Is 48V on?** button listens and turns green when a studio mic comes alive. The power itself has to come from your real interface.
 - **If a mic comes unplugged,** the take is kept.
 
@@ -110,7 +110,11 @@ When it opens, Hood Audio asks what you are making. **Vocal** gets the mic ready
 
 ![Starting an AI Session](images/ai-session.jpg)
 
-- **AI Session does everything.** Press it, or say "AI engineering", and all you do is perform. It finds the mic that hears you, sets your level, makes a beat if you have none, counts you in, records each part, keeps the best takes, then mixes, masters and saves the song. You can also choose the people and the parts yourself.
+- **AI Session records your vocals.** Press it, or say "AI engineering", and all you do is perform. It finds the mic that hears you, sets your level, counts you in, records each part and keeps the best takes. It never adds a beat. When you are done, it can mix and master the song if you want.
+- **It sets up your mic.** Say "AI, check my mic" and talk for a few seconds. It picks the mic and sets the gain, the low cut and the plugins for your voice and your room, then shows you what it did and why.
+- **Gaming and streaming mic.** On the Interfaces page, press **Gaming** or **Streaming** and talk. It sets everything and sends your mic out with the plugins on.
+- **It fixes problems.** Say "AI, my vocals are muddy", "harsh" or "too quiet", or "fix my vocals". It turns the knobs and tells you why, so you learn while you work.
+- **You are in charge.** Say "stop talking" or "never mind", or press **Turn off AI** at the bottom to switch off all AI help. One press brings it back.
 - **Song check.** Upload a finished song. The AI tells you what holds it back, where it happens and what to try, and it can make an improved version. The song stays on your computer.
 
 ![Song check with its advice](images/song-check.jpg)
@@ -135,7 +139,7 @@ A small meter beside "Listening" shows how loud your mic is, and the mic name ne
 
 | Say | What happens |
 | --- | --- |
-| "AI engineering" | The AI runs the whole recording session |
+| "AI engineering" | The AI runs the recording of your vocals |
 | "Record" | Starts recording |
 | "Stop recording" | Stops, and cuts those words off the take |
 | "Do it again" | Another take of the same part |
@@ -143,6 +147,9 @@ A small meter beside "Listening" shows how loud your mic is, and the mic name ne
 | "Mix and master" | One-click AI mix and master |
 | "Next part", "Pause session", "Keep going", "Finish session" | Moves through an AI Session |
 | "AI, how do I use auto tune" | Answers a question about the studio |
+| "Stop talking", "never mind" | The AI stops and closes its question |
+| "AI, check my mic" | Tests your mic and sets it up |
+| "AI, turn off the AI" | Switches off all AI help |
 | "AI, what's the weather" | Time, temperature and conditions |
 
 ## Auto Tune
@@ -182,6 +189,10 @@ Hear yourself tuned while you record, or add it later. Pick **Hard tune** for th
 
 ![The pad machine](images/pad-machine.jpg)
 
+![Samples dragged in, ready to make a beat](images/drag-samples.jpg)
+
+- **Drag samples in** from Splice, your downloads or any folder, and press **Make a beat**. Drop a file on a pad to put it there. A link from a web page works only if it points at a real audio file.
+- **Ask the AI** to put sounds on the pads, and press **Teach me** for a lesson on the pad machine.
 - **16 pads and four banks,** played with the mouse, the keyboard or a USB pad controller.
 - **Chop** a sample into 8 or 16 pieces, or at every hit, and put them on the pads.
 - **Shape each pad:** pitch, start, end, pan, reverse, and pads that cut each other off.
@@ -203,7 +214,9 @@ Hear yourself tuned while you record, or add it later. Pick **Hard tune** for th
 
 ## Finishing your song
 
-![The Finish page](images/finish.jpg)
+![More song tools, under Song check](images/finish.jpg)
+
+These are on the Song check tab, under **More song tools** and **Clean version**.
 
 - **Hear it anywhere.** Listen to your mix the way a car, a club, a phone speaker or earbuds would play it. Only what you hear changes, never the saved song.
 - **Song time machine.** Go back to how the song was on an earlier day. Going back never deletes anything. It starts keeping days once you have version 0.12.0.
@@ -211,7 +224,7 @@ Hear yourself tuned while you record, or add it later. Pick **Hard tune** for th
 - **Fan test.** Put two mixes behind a private link and let people vote without knowing which is which. The mixes come down when the test ends.
 - **Clean version.** Finds the curse words in your song and makes a radio edit with silence, a beep or the word backwards. Read the words and play it through before you send it out, because it can miss one.
 
-## All 29 plugins
+## All 44 plugins
 
 ![The Plugins page](images/plugins.jpg)
 
@@ -233,6 +246,7 @@ There are ready-made vocal chains too: **Clean booth, Melodic rap, Hard tune, R&
 | **Crew Harmony**<br>Harmony maker | Adds up to four singers in the key of the song. | Hooks and backing vocals. |
 | **Retro Tune**<br>Late 90s auto tune | Hard, stepped tuning. | Dance and throwback vocals. |
 | **Chrome Vox**<br>Robot voice | Turns your voice into a robot that plays the notes or chords. | Intros, hooks and breakdowns. |
+| **Half Time**<br>Half speed effect | Plays your sound at half speed and an octave lower, and still stays on the beat. | Melodies, samples, whole beats and slowed hooks. |
 
 These tuners are Hood Audio's own. If you own another company's auto tune as a VST3, you can load that too.
 
@@ -245,6 +259,11 @@ These tuners are Hood Audio's own. If you own another company's auto tune as a V
 | **Concrete FET**<br>Fast compressor | A very fast, aggressive compressor modeled on the idea of 1960s transistor studio units. It pins a vocal to the front of the song. | Rap vocals, energetic hooks, snares, bass, anything that needs attitude. |
 | **Velvet Opto**<br>Smooth compressor | A slow, gentle leveler. It evens out a performance so quiet words and loud words sit together, and you do not hear it work. | Sung vocals, bass, soft guitars. The classic move is Concrete FET first for peaks, then this for smoothness. |
 | **Crew Glue**<br>Bus compressor | Makes a group of sounds move together, so a mix feels like one record instead of separate tracks. | Drum tracks, the full beat, and the master. |
+| **Punch Maker**<br>Punch and tail | Makes drums hit harder or softer, and makes their tails longer or shorter. | Kicks, snares, 808s, chopped samples and plucked guitars. |
+| **Rider**<br>Automatic vocal volume | Keeps your voice at one volume by riding the fader for you, word by word. | Lead vocals that jump between loud and quiet, podcasts and talking on a stream. |
+| **Smooth Out**<br>Harshness remover | Finds the sharp, painful parts of a voice and turns down only those, only while they happen. | Harsh vocals, cheap mics, sharp hi-hats and bright synths. |
+| **Up Down**<br>Three band loudness | Turns the loud parts down and the quiet parts up at the same time, in the lows, the mids and the highs. | Synths, 808s, drums, hooks and ad-libs that should sound huge and modern. |
+| **Chop Gate**<br>Rhythm gate | Chops a long sound into a rhythm that fits your beat. | Pads, held notes, long ad-libs and synths that need movement. |
 
 #### EQ
 
@@ -253,6 +272,8 @@ These tuners are Hood Audio's own. If you own another company's auto tune as a V
 | **Crystal EQ**<br>Clean EQ | A clean, precise equalizer for fixing problems. It adds no color of its own. | Removing rumble, mud, boxiness and harsh spots on anything. |
 | **Block Console**<br>Console EQ | A musical EQ with the feel of a big studio desk. Broad at small settings, focused at big ones. | Shaping drums, vocals and guitars when you want punch, not repair. |
 | **Silk Passive**<br>Tone EQ | A smooth, wide tone shaper in the spirit of 1950s tube program equalizers. It is hard to make it sound bad. | Air on vocals, weight on 808s and kicks, polish on a full mix. |
+| **Nine Bands**<br>Graphic EQ | Nine volume knobs for nine parts of the sound, from deep bass to air. What you see is what you hear. | Quick tone fixes on vocals, beats and guitars, and learning what each part of the sound does. |
+| **Sweep**<br>One knob filter | One big knob. Left makes the sound dark like it is under water, right makes it thin like a small radio. | Intros, breakdowns, build-ups and beats that make room for a voice. |
 
 #### Color
 
@@ -263,6 +284,9 @@ These tuners are Hood Audio's own. If you own another company's auto tune as a V
 | **Skylight**<br>Exciter | Adds sparkle that was never recorded, so a dull mic sounds expensive. | Dull vocals, cheap mics, acoustic guitars, hats. |
 | **Phone Booth**<br>Telephone and lo-fi | Makes a voice sound like it is coming through a phone, a radio or a broken speaker. | Intros, adlibs, call and response, breakdowns. |
 | **Blank Tape**<br>Cassette with no music | Tape hiss, a low hum, the motor and the reels. | Intros, outros, lo-fi beats and skits. |
+| **Fuzz Box**<br>Distortion | Breaks the sound up, from a little edge to full destruction, in five different ways. | Rage vocals, ad-libs, 808s that must be heard on a phone, and dirty drums. |
+| **Deep End**<br>Bass maker | Adds a deep note under the bass, and makes bass show up on speakers that are too small for it. | 808s, kicks, bass lines and thin beats. |
+| **Garage Amp**<br>Guitar and bass amp | A guitar amp and its speaker, with four different amps inside. | Guitars and basses plugged straight in, and samples or vocals that need to sound like they came out of an amp. |
 
 #### Space
 
@@ -271,6 +295,7 @@ These tuners are Hood Audio's own. If you own another company's auto tune as a V
 | **Steel Plate**<br>Plate reverb | A bright, dense reverb like the giant steel sheets studios hung in back rooms. The classic vocal reverb. | Lead vocals, snares, claps. |
 | **Room & Hall**<br>Room reverb | Puts a sound in a real-feeling place: a tight booth, a live room or a big hall. | Making dry vocals and drum sounds feel like they were recorded somewhere. |
 | **Echo Block**<br>Tape delay | Echoes that repeat in time with the beat and get darker as they fade. | Throws at the end of lines, wide adlibs, rhythm on synths. |
+| **Glow Verb**<br>Shimmer reverb | A huge reverb with a choir of light on top. Every word turns into a glowing pad. | Hooks, intros, pianos, guitars and long held notes. |
 
 #### Width
 
@@ -279,6 +304,9 @@ These tuners are Hood Audio's own. If you own another company's auto tune as a V
 | **Wide Chorus**<br>Chorus | Thickens and widens a sound with a slow, watery shimmer. | Background vocals, keys, clean guitars, pads. |
 | **Stacker**<br>Vocal doubler | Fakes the sound of singing the same part three times, so one take sounds wide and stacked. | Hooks, adlibs, thin lead vocals. |
 | **Wide Load**<br>Stereo width | Makes a stereo sound wider or narrower, and keeps the bass in the center. | Beats, synths, backing vocals, the master. |
+| **Phase Swirl**<br>Phaser | A slow, liquid swirl that moves through the sound. | Guitars, pads, keys, ad-libs and dreamy hooks. |
+| **Jet Flange**<br>Flanger | The sound of a jet flying over your track. | Drum fills, guitars, transitions and metallic voices. |
+| **Pulse Pan**<br>Tremolo and auto pan | Moves the sound from ear to ear, or pulses its volume, in time with your song. | Ad-libs, hi-hats, pads, guitars and intros. |
 
 #### Mastering
 
@@ -287,7 +315,7 @@ These tuners are Hood Audio's own. If you own another company's auto tune as a V
 | **Three Way**<br>Multiband compressor | Three compressors in one: lows, mids and highs are each controlled on their own. | The master, and full beats you downloaded as one file. |
 | **Ceiling**<br>Limiter | The last step. It makes the song loud and guarantees it never clips. | Last on the master. Also handy on wild drum tracks. |
 
-![A plugin opened up](images/plugin-details.jpg)
+![Fifteen plugins opened up](images/plugin-details.jpg)
 
 ## Live sessions
 
@@ -301,7 +329,7 @@ These tuners are Hood Audio's own. If you own another company's auto tune as a V
 
 ## OBS and calls
 
-- **OBS:** press Send my mic, copy the address, and add it in OBS as a Browser source. Your viewers hear your voice with your plugins on it.
+- **OBS:** in Settings, Audio, press Use my mic in OBS or Discord. Press Send my mic, copy the address, and add it in OBS as a Browser source. Your viewers hear your voice with your plugins on it.
 - **Discord:** share your screen from Discord to let people watch, and turn on the sound for the share.
 - **Deafen:** Discord and the people in your live session go silent by themselves while you record, so party chat stays out of your takes. There is a button for it at the top, or press Ctrl Shift D. On a Mac it only silences the live session.
 - **Discord calls:** use your mixed mic in Discord or Zoom with a free virtual audio cable.
@@ -316,7 +344,9 @@ Write your lyrics next to a rhyming dictionary with exact and close rhymes. It c
 
 ![The Reels page](images/reels.jpg)
 
-It finds the strongest part of your song and makes a video for TikTok, Instagram Reels and YouTube Shorts. Pick from many moving visuals that follow the music, then change the colors, the effects, the words and the shape. You can add your own photos and save a look you like.
+It finds the strongest part of your song and makes a video for TikTok, Instagram Reels and YouTube Shorts. Pick from many moving visuals that follow the music, then change the colors, the effects, the words and the shape. You can add your own photos and videos, and save a look you like.
+
+There are also 24 real video clips of drives, cars, people and the city. They cut on the beat. All of them are public domain or CC0, and the app lists who filmed them.
 
 ## Make it look like yours
 
@@ -339,20 +369,21 @@ It finds the strongest part of your song and makes a video for TikTok, Instagram
 - **Glossary.** Look up anything in the app, or type a whole question. It shows you where the thing is.
 - **What is new.** After an update, a screen shows what changed.
 - **Team and player stats.** Points by team and by player, and who plays, with neon column words in the colors you pick.
-- **Live scores** on a scrolling digital screen, with player stats and a tracker for your parlay picks. Pick which games show on the screen. It only follows the stats and never places bets.
+- **Live scores** change by themselves seconds after ESPN has them, and the team that scored lights up. They run on a scrolling digital screen, with player stats and a tracker for your parlay picks. Pick which games show on the screen. It only follows the stats and never places bets.
 
 ![Points by team with neon colors](images/stats.jpg)
 
 - **Clock and weather** for your city, starting on US Eastern time.
 - **Live globe** with a real map of the world. Turn on Show me, and others see your stage name, your city and state, and your country while the app is open. Never your exact spot. It is off until you turn it on.
-- **Suggest** page that sends your ideas and problems straight to GfromdaNEWZ. Written offline, they go out when you are back online.
+- **Suggest** page. Write an idea or a problem, and it opens Instagram or TikTok with your words copied, ready to paste to GfromdaNEWZ.
+- **Your songs at the start.** The opening screen lists your past songs and has a **Show me around** tour.
 
 ## Your files, privacy and the internet
 
 - **Songs save by themselves** in your Music folder, under Hood Audio.
 - **Songs you upload to copy or rip stay on your computer.**
-- **The new voice tools listen on your computer.** Freestyle to song and Clean version need a free download once, about 104 MB for each language. Only Fan test puts sound online, and only the two mixes you choose.
-- **Works offline.** Recording, beats, mixing, mastering, lyrics and voice commands need no internet. Live sessions, the globe, suggestions, scores, weather and updates do.
+- **The new voice tools listen on your computer.** For English, nothing needs to be downloaded. Spanish needs one free download of about 104 MB. Only Fan test puts sound online, and only the two mixes you choose.
+- **Works offline.** Recording, beats, mixing, mastering, lyrics, voice commands and the AI need no internet. Live sessions, fan votes, the globe, sending suggestions, scores, stats, weather, updates and the one-time Spanish downloads do.
 - **Updates:** when a new version is out and you are online, the app tells you and asks first. Your version and an Update Hood Audio link are always at the bottom right. On a Mac you drag the new version into Applications yourself.
 
 ## What it does not do yet
