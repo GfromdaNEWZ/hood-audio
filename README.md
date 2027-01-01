@@ -83,7 +83,7 @@ When it opens, Hood Audio asks what you are making. **Vocal** gets the mic ready
 - **It asks what you are recording with.** If more than one mic or interface is connected, each one shows a moving bar, so you can see which one hears you.
 - **USB mics, headset mics and audio interfaces** all work, as long as your computer shows them as a sound input.
 - **Interfaces with more than two inputs** are supported, up to 32. Pick the input your mic is plugged into.
-- **Eight on-screen interfaces,** for people who do not own one. Each has its own sound, controls and a page that explains how to use it. What it does is saved in the take, like on a real interface.
+- **Fourteen on-screen interfaces,** for people who do not own one. Each has its own sound, controls and a page that explains how to use it. What it does is saved in the take, like on a real interface.
 - **Set up my mic** shows how to plug in your mic and whether it needs 48V. The **Is 48V on?** button listens and turns green when a studio mic comes alive. The power itself has to come from your real interface.
 - **If a mic comes unplugged,** the take is kept.
 
@@ -99,6 +99,12 @@ When it opens, Hood Audio asks what you are making. **Vocal** gets the mic ready
 | **On Air** | Streaming, talking and podcasts |
 | **Pocket 1** | People without a studio mic yet |
 | **Back Porch** | Guitar or bass without an amp, with a tuner |
+| **Night Shift** | Whispers and late nights, when you can't be loud |
+| **Double Take** | Hooks that sound stacked, from one take |
+| **Dirty Line** | Phone and radio effects on a word or an adlib |
+| **Big Mouth** | A talk box: your voice shapes a synth |
+| **Mouth Kit** | Beatboxing a drum beat |
+| **Crate Digger** | Sampling a record, a phone or a keyboard |
 
 ## The AI engineer
 
