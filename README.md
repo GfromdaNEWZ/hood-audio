@@ -329,13 +329,17 @@ These tuners are Hood Audio's own. If you own another company's auto tune as a V
 
 ## Live sessions
 
-![A live session with three people on camera](images/live-session.jpg)
+![A live session: the AI has set up the guest and they are ready to record](images/live-session.jpg)
 
-- **Record someone who is somewhere else.** Send them a room code. They hear your song in time and are recorded on their own computer, then the full-quality take lands on your track. They need Hood Audio too.
-- **Beat session.** You and a friend work on the same beat at once.
-- **Cameras, talk and chat** for everyone in the room.
-- **See who is in.** Names show at the top and blink when someone joins. You choose who to let in.
-- **The AI can run it.** Start an AI Session for your guests.
+1. Open **Live session** and press **Recording session** or **Beat session**. The invite is copied for you.
+2. Paste it in a text or a DM. Your friend pastes it on their own Live session page and is in. They need Hood Audio too.
+3. In a recording session, the AI makes a track with their name, sets their mic while they talk, and sends them your song. Then press **Record** and their name.
+
+- **Full quality from anywhere.** They hear your song in time and are recorded on their own computer, then the take lands on their track.
+- **Beat session.** You both land on the same beat. Everyone changes it and hears it right away.
+- **Cameras in your Discord.** Connect a voice channel of your Discord once. Everyone you let in gets a button that opens it, and turns their camera on there. On Windows, Discord stays silent while you are in the session, so you do not hear anyone twice.
+- **You decide who gets in.** People with your whole invite come in right away. Someone who only types the room code has to be let in by you, and you can turn the automatic part off.
+- **The AI can run it.** Press **Let the AI run the whole session**, and it counts your guest in, records each part and keeps the best takes.
 
 ## OBS and calls
 
